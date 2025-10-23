@@ -16,7 +16,7 @@ public class OderDto {
     private long id;
     private String salesAgent;
     private double totalAmount;
-    Map<String,Integer> foods;
-    Map<String , Integer> tickets;
+    Map<Long,Integer> foods;
+    Map<Long , Integer> tickets;
     private LocalDateTime oderDate;
 }

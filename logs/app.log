@@ -1,150 +1,150 @@
-"2025-10-18 19:15:19 Starting Md05Session12BaiTongHopNamingLoggingApplication using Java 17.0.15 with PID 14984 (C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging\build\classes\java\main started by phamn in C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging)
-""2025-10-18 19:15:19 No active profile set, falling back to 1 default profile: "default"
-""2025-10-18 19:15:21 Starting service [Tomcat]
-""2025-10-18 19:15:21 Starting Servlet engine: [Apache Tomcat/10.1.46]
-""2025-10-18 19:15:21 Initializing Spring embedded WebApplicationContext
-""2025-10-18 19:15:22 HHH000204: Processing PersistenceUnitInfo [name: default]
-""2025-10-18 19:15:22 HHH000412: Hibernate ORM core version 6.6.29.Final
-""2025-10-18 19:15:22 HHH000026: Second-level cache disabled
-""2025-10-18 19:15:22 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:15:22 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:15:22 Adding type registration java.lang.Boolean -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:15:22 Adding type registration numeric_boolean -> org.hibernate.type.BasicTypeReference@3673b264
-""2025-10-18 19:15:22 Adding type registration org.hibernate.type.NumericBooleanConverter -> org.hibernate.type.BasicTypeReference@3673b264
-""2025-10-18 19:15:22 Adding type registration true_false -> org.hibernate.type.BasicTypeReference@24d54e37
-""2025-10-18 19:15:22 Adding type registration org.hibernate.type.TrueFalseConverter -> org.hibernate.type.BasicTypeReference@24d54e37
-""2025-10-18 19:15:22 Adding type registration yes_no -> org.hibernate.type.BasicTypeReference@5cae8172
-""2025-10-18 19:15:22 Adding type registration org.hibernate.type.YesNoConverter -> org.hibernate.type.BasicTypeReference@5cae8172
-""2025-10-18 19:15:22 Adding type registration byte -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:15:22 Adding type registration byte -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:15:22 Adding type registration java.lang.Byte -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:15:22 Adding type registration binary -> org.hibernate.type.BasicTypeReference@ca3fe29
-""2025-10-18 19:15:22 Adding type registration byte[] -> org.hibernate.type.BasicTypeReference@ca3fe29
-""2025-10-18 19:15:22 Adding type registration [B -> org.hibernate.type.BasicTypeReference@ca3fe29
-""2025-10-18 19:15:22 Adding type registration binary_wrapper -> org.hibernate.type.BasicTypeReference@494eadb4
-""2025-10-18 19:15:22 Adding type registration wrapper-binary -> org.hibernate.type.BasicTypeReference@494eadb4
-""2025-10-18 19:15:22 Adding type registration image -> org.hibernate.type.BasicTypeReference@5a0f5002
-""2025-10-18 19:15:22 Adding type registration blob -> org.hibernate.type.BasicTypeReference@1522e472
-""2025-10-18 19:15:22 Adding type registration java.sql.Blob -> org.hibernate.type.BasicTypeReference@1522e472
-""2025-10-18 19:15:22 Adding type registration materialized_blob -> org.hibernate.type.BasicTypeReference@1fe651e1
-""2025-10-18 19:15:22 Adding type registration materialized_blob_wrapper -> org.hibernate.type.BasicTypeReference@23797ca4
-""2025-10-18 19:15:22 Adding type registration short -> org.hibernate.type.BasicTypeReference@356a789
-""2025-10-18 19:15:22 Adding type registration short -> org.hibernate.type.BasicTypeReference@356a789
-""2025-10-18 19:15:22 Adding type registration java.lang.Short -> org.hibernate.type.BasicTypeReference@356a789
-""2025-10-18 19:15:22 Adding type registration integer -> org.hibernate.type.BasicTypeReference@155d2e5
-""2025-10-18 19:15:22 Adding type registration int -> org.hibernate.type.BasicTypeReference@155d2e5
-""2025-10-18 19:15:22 Adding type registration java.lang.Integer -> org.hibernate.type.BasicTypeReference@155d2e5
-""2025-10-18 19:15:22 Adding type registration long -> org.hibernate.type.BasicTypeReference@2c11e277
-""2025-10-18 19:15:22 Adding type registration long -> org.hibernate.type.BasicTypeReference@2c11e277
-""2025-10-18 19:15:22 Adding type registration java.lang.Long -> org.hibernate.type.BasicTypeReference@2c11e277
-""2025-10-18 19:15:22 Adding type registration float -> org.hibernate.type.BasicTypeReference@44e5270d
-""2025-10-18 19:15:22 Adding type registration float -> org.hibernate.type.BasicTypeReference@44e5270d
-""2025-10-18 19:15:22 Adding type registration java.lang.Float -> org.hibernate.type.BasicTypeReference@44e5270d
-""2025-10-18 19:15:22 Adding type registration double -> org.hibernate.type.BasicTypeReference@7239aaf7
-""2025-10-18 19:15:22 Adding type registration double -> org.hibernate.type.BasicTypeReference@7239aaf7
-""2025-10-18 19:15:22 Adding type registration java.lang.Double -> org.hibernate.type.BasicTypeReference@7239aaf7
-""2025-10-18 19:15:22 Adding type registration big_integer -> org.hibernate.type.BasicTypeReference@5d548caf
-""2025-10-18 19:15:22 Adding type registration java.math.BigInteger -> org.hibernate.type.BasicTypeReference@5d548caf
-""2025-10-18 19:15:22 Adding type registration big_decimal -> org.hibernate.type.BasicTypeReference@7ef5df28
-""2025-10-18 19:15:22 Adding type registration java.math.BigDecimal -> org.hibernate.type.BasicTypeReference@7ef5df28
-""2025-10-18 19:15:22 Adding type registration character -> org.hibernate.type.BasicTypeReference@134552b4
-""2025-10-18 19:15:22 Adding type registration char -> org.hibernate.type.BasicTypeReference@134552b4
-""2025-10-18 19:15:22 Adding type registration java.lang.Character -> org.hibernate.type.BasicTypeReference@134552b4
-""2025-10-18 19:15:22 Adding type registration character_nchar -> org.hibernate.type.BasicTypeReference@2c143c39
-""2025-10-18 19:15:22 Adding type registration string -> org.hibernate.type.BasicTypeReference@55dcece0
-""2025-10-18 19:15:22 Adding type registration java.lang.String -> org.hibernate.type.BasicTypeReference@55dcece0
-""2025-10-18 19:15:22 Adding type registration nstring -> org.hibernate.type.BasicTypeReference@58075ec
-""2025-10-18 19:15:22 Adding type registration characters -> org.hibernate.type.BasicTypeReference@3ce9571a
-""2025-10-18 19:15:22 Adding type registration char[] -> org.hibernate.type.BasicTypeReference@3ce9571a
-""2025-10-18 19:15:22 Adding type registration [C -> org.hibernate.type.BasicTypeReference@3ce9571a
-""2025-10-18 19:15:22 Adding type registration wrapper-characters -> org.hibernate.type.BasicTypeReference@3111414a
-""2025-10-18 19:15:22 Adding type registration text -> org.hibernate.type.BasicTypeReference@3180064
-""2025-10-18 19:15:22 Adding type registration ntext -> org.hibernate.type.BasicTypeReference@5313afe
-""2025-10-18 19:15:22 Adding type registration clob -> org.hibernate.type.BasicTypeReference@7396ecc5
-""2025-10-18 19:15:22 Adding type registration java.sql.Clob -> org.hibernate.type.BasicTypeReference@7396ecc5
-""2025-10-18 19:15:22 Adding type registration nclob -> org.hibernate.type.BasicTypeReference@48b6f8ec
-""2025-10-18 19:15:22 Adding type registration java.sql.NClob -> org.hibernate.type.BasicTypeReference@48b6f8ec
-""2025-10-18 19:15:22 Adding type registration materialized_clob -> org.hibernate.type.BasicTypeReference@b6edabe
-""2025-10-18 19:15:22 Adding type registration materialized_clob_char_array -> org.hibernate.type.BasicTypeReference@704f7e7
-""2025-10-18 19:15:22 Adding type registration materialized_clob_character_array -> org.hibernate.type.BasicTypeReference@43b0d306
-""2025-10-18 19:15:22 Adding type registration materialized_nclob -> org.hibernate.type.BasicTypeReference@3cbe2204
-""2025-10-18 19:15:22 Adding type registration materialized_nclob_character_array -> org.hibernate.type.BasicTypeReference@4178a407
-""2025-10-18 19:15:22 Adding type registration materialized_nclob_char_array -> org.hibernate.type.BasicTypeReference@6163c800
-""2025-10-18 19:15:22 Adding type registration Duration -> org.hibernate.type.BasicTypeReference@240e0fc9
-""2025-10-18 19:15:22 Adding type registration java.time.Duration -> org.hibernate.type.BasicTypeReference@240e0fc9
-""2025-10-18 19:15:22 Adding type registration LocalDateTime -> org.hibernate.type.BasicTypeReference@69eda74e
-""2025-10-18 19:15:22 Adding type registration java.time.LocalDateTime -> org.hibernate.type.BasicTypeReference@69eda74e
-""2025-10-18 19:15:22 Adding type registration LocalDate -> org.hibernate.type.BasicTypeReference@6db16ee8
-""2025-10-18 19:15:22 Adding type registration java.time.LocalDate -> org.hibernate.type.BasicTypeReference@6db16ee8
-""2025-10-18 19:15:22 Adding type registration LocalTime -> org.hibernate.type.BasicTypeReference@12ed8896
-""2025-10-18 19:15:22 Adding type registration java.time.LocalTime -> org.hibernate.type.BasicTypeReference@12ed8896
-""2025-10-18 19:15:22 Adding type registration OffsetDateTime -> org.hibernate.type.BasicTypeReference@46c9bd45
-""2025-10-18 19:15:22 Adding type registration java.time.OffsetDateTime -> org.hibernate.type.BasicTypeReference@46c9bd45
-""2025-10-18 19:15:22 Adding type registration OffsetDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@421ab505
-""2025-10-18 19:15:22 Adding type registration OffsetDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@243a5580
-""2025-10-18 19:15:22 Adding type registration OffsetTime -> org.hibernate.type.BasicTypeReference@5aedd0a9
-""2025-10-18 19:15:22 Adding type registration java.time.OffsetTime -> org.hibernate.type.BasicTypeReference@5aedd0a9
-""2025-10-18 19:15:22 Adding type registration OffsetTimeUtc -> org.hibernate.type.BasicTypeReference@51c57d24
-""2025-10-18 19:15:22 Adding type registration OffsetTimeWithTimezone -> org.hibernate.type.BasicTypeReference@46e04884
-""2025-10-18 19:15:22 Adding type registration OffsetTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@3000838d
-""2025-10-18 19:15:22 Adding type registration ZonedDateTime -> org.hibernate.type.BasicTypeReference@4dc75bc
-""2025-10-18 19:15:22 Adding type registration java.time.ZonedDateTime -> org.hibernate.type.BasicTypeReference@4dc75bc
-""2025-10-18 19:15:22 Adding type registration ZonedDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@7e0a145e
-""2025-10-18 19:15:22 Adding type registration ZonedDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@3aead773
-""2025-10-18 19:15:22 Adding type registration date -> org.hibernate.type.BasicTypeReference@ec22748
-""2025-10-18 19:15:22 Adding type registration java.sql.Date -> org.hibernate.type.BasicTypeReference@ec22748
-""2025-10-18 19:15:22 Adding type registration time -> org.hibernate.type.BasicTypeReference@69d4c2b9
-""2025-10-18 19:15:22 Adding type registration java.sql.Time -> org.hibernate.type.BasicTypeReference@69d4c2b9
-""2025-10-18 19:15:22 Adding type registration timestamp -> org.hibernate.type.BasicTypeReference@47528339
-""2025-10-18 19:15:22 Adding type registration java.sql.Timestamp -> org.hibernate.type.BasicTypeReference@47528339
-""2025-10-18 19:15:22 Adding type registration java.util.Date -> org.hibernate.type.BasicTypeReference@47528339
-""2025-10-18 19:15:22 Adding type registration calendar -> org.hibernate.type.BasicTypeReference@2b6f95ef
-""2025-10-18 19:15:22 Adding type registration java.util.Calendar -> org.hibernate.type.BasicTypeReference@2b6f95ef
-""2025-10-18 19:15:22 Adding type registration java.util.GregorianCalendar -> org.hibernate.type.BasicTypeReference@2b6f95ef
-""2025-10-18 19:15:22 Adding type registration calendar_date -> org.hibernate.type.BasicTypeReference@34880fad
-""2025-10-18 19:15:22 Adding type registration calendar_time -> org.hibernate.type.BasicTypeReference@7b86c28f
-""2025-10-18 19:15:22 Adding type registration instant -> org.hibernate.type.BasicTypeReference@281edd8d
-""2025-10-18 19:15:22 Adding type registration java.time.Instant -> org.hibernate.type.BasicTypeReference@281edd8d
-""2025-10-18 19:15:22 Adding type registration uuid -> org.hibernate.type.BasicTypeReference@7f89f58c
-""2025-10-18 19:15:22 Adding type registration java.util.UUID -> org.hibernate.type.BasicTypeReference@7f89f58c
-""2025-10-18 19:15:22 Adding type registration pg-uuid -> org.hibernate.type.BasicTypeReference@7f89f58c
-""2025-10-18 19:15:22 Adding type registration uuid-binary -> org.hibernate.type.BasicTypeReference@b0868b7
-""2025-10-18 19:15:22 Adding type registration uuid-char -> org.hibernate.type.BasicTypeReference@465741e3
-""2025-10-18 19:15:22 Adding type registration class -> org.hibernate.type.BasicTypeReference@187b1e11
-""2025-10-18 19:15:22 Adding type registration java.lang.Class -> org.hibernate.type.BasicTypeReference@187b1e11
-""2025-10-18 19:15:22 Adding type registration currency -> org.hibernate.type.BasicTypeReference@286ead07
-""2025-10-18 19:15:22 Adding type registration Currency -> org.hibernate.type.BasicTypeReference@286ead07
-""2025-10-18 19:15:22 Adding type registration java.util.Currency -> org.hibernate.type.BasicTypeReference@286ead07
-""2025-10-18 19:15:22 Adding type registration locale -> org.hibernate.type.BasicTypeReference@606b356d
-""2025-10-18 19:15:22 Adding type registration java.util.Locale -> org.hibernate.type.BasicTypeReference@606b356d
-""2025-10-18 19:15:22 Adding type registration serializable -> org.hibernate.type.BasicTypeReference@1c4f38da
-""2025-10-18 19:15:22 Adding type registration java.io.Serializable -> org.hibernate.type.BasicTypeReference@1c4f38da
-""2025-10-18 19:15:22 Adding type registration timezone -> org.hibernate.type.BasicTypeReference@5c0426d4
-""2025-10-18 19:15:22 Adding type registration java.util.TimeZone -> org.hibernate.type.BasicTypeReference@5c0426d4
-""2025-10-18 19:15:22 Adding type registration ZoneOffset -> org.hibernate.type.BasicTypeReference@15faec6
-""2025-10-18 19:15:22 Adding type registration java.time.ZoneOffset -> org.hibernate.type.BasicTypeReference@15faec6
-""2025-10-18 19:15:22 Adding type registration url -> org.hibernate.type.BasicTypeReference@38a623dd
-""2025-10-18 19:15:22 Adding type registration java.net.URL -> org.hibernate.type.BasicTypeReference@38a623dd
-""2025-10-18 19:15:22 Adding type registration vector -> org.hibernate.type.BasicTypeReference@5d4a55fb
-""2025-10-18 19:15:22 Adding type registration float_vector -> org.hibernate.type.BasicTypeReference@2085fa00
-""2025-10-18 19:15:22 Adding type registration double_vector -> org.hibernate.type.BasicTypeReference@5cd04948
-""2025-10-18 19:15:22 Adding type registration byte_vector -> org.hibernate.type.BasicTypeReference@55e131c4
-""2025-10-18 19:15:22 Adding type registration row_version -> org.hibernate.type.BasicTypeReference@5a8b430e
-""2025-10-18 19:15:22 Adding type registration object -> org.hibernate.type.JavaObjectType@6bf09e54
-""2025-10-18 19:15:22 Adding type registration java.lang.Object -> org.hibernate.type.JavaObjectType@6bf09e54
-""2025-10-18 19:15:22 Adding type registration null -> org.hibernate.type.NullType@653357e0
-""2025-10-18 19:15:22 Adding type registration imm_date -> org.hibernate.type.BasicTypeReference@6e773619
-""2025-10-18 19:15:22 Adding type registration imm_time -> org.hibernate.type.BasicTypeReference@115d1cc1
-""2025-10-18 19:15:22 Adding type registration imm_timestamp -> org.hibernate.type.BasicTypeReference@316ede13
-""2025-10-18 19:15:22 Adding type registration imm_calendar -> org.hibernate.type.BasicTypeReference@4e9d1389
-""2025-10-18 19:15:22 Adding type registration imm_calendar_date -> org.hibernate.type.BasicTypeReference@198d33bd
-""2025-10-18 19:15:22 Adding type registration imm_calendar_time -> org.hibernate.type.BasicTypeReference@604f9f59
-""2025-10-18 19:15:22 Adding type registration imm_binary -> org.hibernate.type.BasicTypeReference@27164b05
-""2025-10-18 19:15:22 Adding type registration imm_serializable -> org.hibernate.type.BasicTypeReference@1310535
-""2025-10-18 19:15:22 HikariPool-1 - Starting...
-""2025-10-18 19:15:23 HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1bf2b930
-""2025-10-18 19:15:23 HikariPool-1 - Start completed.
-""2025-10-18 19:15:23 HHH10001005: Database info:
+"2025-10-23 07:27:58 Starting Md05Session12BaiTongHopNamingLoggingApplication using Java 17.0.15 with PID 15640 (C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging\build\classes\java\main started by phamn in C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging)
+""2025-10-23 07:27:58 No active profile set, falling back to 1 default profile: "default"
+""2025-10-23 07:28:00 Starting service [Tomcat]
+""2025-10-23 07:28:00 Starting Servlet engine: [Apache Tomcat/10.1.46]
+""2025-10-23 07:28:00 Initializing Spring embedded WebApplicationContext
+""2025-10-23 07:28:00 HHH000204: Processing PersistenceUnitInfo [name: default]
+""2025-10-23 07:28:00 HHH000412: Hibernate ORM core version 6.6.29.Final
+""2025-10-23 07:28:00 HHH000026: Second-level cache disabled
+""2025-10-23 07:28:00 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@46e04884
+""2025-10-23 07:28:00 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@46e04884
+""2025-10-23 07:28:00 Adding type registration java.lang.Boolean -> org.hibernate.type.BasicTypeReference@46e04884
+""2025-10-23 07:28:00 Adding type registration numeric_boolean -> org.hibernate.type.BasicTypeReference@3000838d
+""2025-10-23 07:28:00 Adding type registration org.hibernate.type.NumericBooleanConverter -> org.hibernate.type.BasicTypeReference@3000838d
+""2025-10-23 07:28:00 Adding type registration true_false -> org.hibernate.type.BasicTypeReference@4dc75bc
+""2025-10-23 07:28:00 Adding type registration org.hibernate.type.TrueFalseConverter -> org.hibernate.type.BasicTypeReference@4dc75bc
+""2025-10-23 07:28:00 Adding type registration yes_no -> org.hibernate.type.BasicTypeReference@7e0a145e
+""2025-10-23 07:28:00 Adding type registration org.hibernate.type.YesNoConverter -> org.hibernate.type.BasicTypeReference@7e0a145e
+""2025-10-23 07:28:00 Adding type registration byte -> org.hibernate.type.BasicTypeReference@3aead773
+""2025-10-23 07:28:00 Adding type registration byte -> org.hibernate.type.BasicTypeReference@3aead773
+""2025-10-23 07:28:00 Adding type registration java.lang.Byte -> org.hibernate.type.BasicTypeReference@3aead773
+""2025-10-23 07:28:00 Adding type registration binary -> org.hibernate.type.BasicTypeReference@ec22748
+""2025-10-23 07:28:00 Adding type registration byte[] -> org.hibernate.type.BasicTypeReference@ec22748
+""2025-10-23 07:28:00 Adding type registration [B -> org.hibernate.type.BasicTypeReference@ec22748
+""2025-10-23 07:28:00 Adding type registration binary_wrapper -> org.hibernate.type.BasicTypeReference@2b6f95ef
+""2025-10-23 07:28:00 Adding type registration wrapper-binary -> org.hibernate.type.BasicTypeReference@2b6f95ef
+""2025-10-23 07:28:00 Adding type registration image -> org.hibernate.type.BasicTypeReference@34880fad
+""2025-10-23 07:28:00 Adding type registration blob -> org.hibernate.type.BasicTypeReference@7b86c28f
+""2025-10-23 07:28:00 Adding type registration java.sql.Blob -> org.hibernate.type.BasicTypeReference@7b86c28f
+""2025-10-23 07:28:00 Adding type registration materialized_blob -> org.hibernate.type.BasicTypeReference@281edd8d
+""2025-10-23 07:28:00 Adding type registration materialized_blob_wrapper -> org.hibernate.type.BasicTypeReference@7f89f58c
+""2025-10-23 07:28:00 Adding type registration short -> org.hibernate.type.BasicTypeReference@b0868b7
+""2025-10-23 07:28:00 Adding type registration short -> org.hibernate.type.BasicTypeReference@b0868b7
+""2025-10-23 07:28:00 Adding type registration java.lang.Short -> org.hibernate.type.BasicTypeReference@b0868b7
+""2025-10-23 07:28:00 Adding type registration integer -> org.hibernate.type.BasicTypeReference@465741e3
+""2025-10-23 07:28:00 Adding type registration int -> org.hibernate.type.BasicTypeReference@465741e3
+""2025-10-23 07:28:00 Adding type registration java.lang.Integer -> org.hibernate.type.BasicTypeReference@465741e3
+""2025-10-23 07:28:00 Adding type registration long -> org.hibernate.type.BasicTypeReference@187b1e11
+""2025-10-23 07:28:00 Adding type registration long -> org.hibernate.type.BasicTypeReference@187b1e11
+""2025-10-23 07:28:00 Adding type registration java.lang.Long -> org.hibernate.type.BasicTypeReference@187b1e11
+""2025-10-23 07:28:00 Adding type registration float -> org.hibernate.type.BasicTypeReference@286ead07
+""2025-10-23 07:28:00 Adding type registration float -> org.hibernate.type.BasicTypeReference@286ead07
+""2025-10-23 07:28:00 Adding type registration java.lang.Float -> org.hibernate.type.BasicTypeReference@286ead07
+""2025-10-23 07:28:00 Adding type registration double -> org.hibernate.type.BasicTypeReference@606b356d
+""2025-10-23 07:28:00 Adding type registration double -> org.hibernate.type.BasicTypeReference@606b356d
+""2025-10-23 07:28:00 Adding type registration java.lang.Double -> org.hibernate.type.BasicTypeReference@606b356d
+""2025-10-23 07:28:00 Adding type registration big_integer -> org.hibernate.type.BasicTypeReference@1c4f38da
+""2025-10-23 07:28:00 Adding type registration java.math.BigInteger -> org.hibernate.type.BasicTypeReference@1c4f38da
+""2025-10-23 07:28:00 Adding type registration big_decimal -> org.hibernate.type.BasicTypeReference@5c0426d4
+""2025-10-23 07:28:00 Adding type registration java.math.BigDecimal -> org.hibernate.type.BasicTypeReference@5c0426d4
+""2025-10-23 07:28:00 Adding type registration character -> org.hibernate.type.BasicTypeReference@15faec6
+""2025-10-23 07:28:00 Adding type registration char -> org.hibernate.type.BasicTypeReference@15faec6
+""2025-10-23 07:28:00 Adding type registration java.lang.Character -> org.hibernate.type.BasicTypeReference@15faec6
+""2025-10-23 07:28:00 Adding type registration character_nchar -> org.hibernate.type.BasicTypeReference@38a623dd
+""2025-10-23 07:28:00 Adding type registration string -> org.hibernate.type.BasicTypeReference@5d4a55fb
+""2025-10-23 07:28:00 Adding type registration java.lang.String -> org.hibernate.type.BasicTypeReference@5d4a55fb
+""2025-10-23 07:28:00 Adding type registration nstring -> org.hibernate.type.BasicTypeReference@2085fa00
+""2025-10-23 07:28:00 Adding type registration characters -> org.hibernate.type.BasicTypeReference@5cd04948
+""2025-10-23 07:28:00 Adding type registration char[] -> org.hibernate.type.BasicTypeReference@5cd04948
+""2025-10-23 07:28:00 Adding type registration [C -> org.hibernate.type.BasicTypeReference@5cd04948
+""2025-10-23 07:28:00 Adding type registration wrapper-characters -> org.hibernate.type.BasicTypeReference@55e131c4
+""2025-10-23 07:28:00 Adding type registration text -> org.hibernate.type.BasicTypeReference@5a8b430e
+""2025-10-23 07:28:00 Adding type registration ntext -> org.hibernate.type.BasicTypeReference@55d1e7a5
+""2025-10-23 07:28:00 Adding type registration clob -> org.hibernate.type.BasicTypeReference@b957e5e
+""2025-10-23 07:28:00 Adding type registration java.sql.Clob -> org.hibernate.type.BasicTypeReference@b957e5e
+""2025-10-23 07:28:00 Adding type registration nclob -> org.hibernate.type.BasicTypeReference@572611f9
+""2025-10-23 07:28:00 Adding type registration java.sql.NClob -> org.hibernate.type.BasicTypeReference@572611f9
+""2025-10-23 07:28:00 Adding type registration materialized_clob -> org.hibernate.type.BasicTypeReference@57b5bb20
+""2025-10-23 07:28:00 Adding type registration materialized_clob_char_array -> org.hibernate.type.BasicTypeReference@d8392bc
+""2025-10-23 07:28:00 Adding type registration materialized_clob_character_array -> org.hibernate.type.BasicTypeReference@2dc46adc
+""2025-10-23 07:28:00 Adding type registration materialized_nclob -> org.hibernate.type.BasicTypeReference@4a0a0f44
+""2025-10-23 07:28:00 Adding type registration materialized_nclob_character_array -> org.hibernate.type.BasicTypeReference@309cc19e
+""2025-10-23 07:28:00 Adding type registration materialized_nclob_char_array -> org.hibernate.type.BasicTypeReference@211ba343
+""2025-10-23 07:28:00 Adding type registration Duration -> org.hibernate.type.BasicTypeReference@2f07af36
+""2025-10-23 07:28:00 Adding type registration java.time.Duration -> org.hibernate.type.BasicTypeReference@2f07af36
+""2025-10-23 07:28:00 Adding type registration LocalDateTime -> org.hibernate.type.BasicTypeReference@35edf5bd
+""2025-10-23 07:28:00 Adding type registration java.time.LocalDateTime -> org.hibernate.type.BasicTypeReference@35edf5bd
+""2025-10-23 07:28:00 Adding type registration LocalDate -> org.hibernate.type.BasicTypeReference@63ab42af
+""2025-10-23 07:28:00 Adding type registration java.time.LocalDate -> org.hibernate.type.BasicTypeReference@63ab42af
+""2025-10-23 07:28:00 Adding type registration LocalTime -> org.hibernate.type.BasicTypeReference@1fd6f422
+""2025-10-23 07:28:00 Adding type registration java.time.LocalTime -> org.hibernate.type.BasicTypeReference@1fd6f422
+""2025-10-23 07:28:00 Adding type registration OffsetDateTime -> org.hibernate.type.BasicTypeReference@dba96f1
+""2025-10-23 07:28:00 Adding type registration java.time.OffsetDateTime -> org.hibernate.type.BasicTypeReference@dba96f1
+""2025-10-23 07:28:00 Adding type registration OffsetDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@5720cae6
+""2025-10-23 07:28:00 Adding type registration OffsetDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@6ea75497
+""2025-10-23 07:28:00 Adding type registration OffsetTime -> org.hibernate.type.BasicTypeReference@4678da85
+""2025-10-23 07:28:00 Adding type registration java.time.OffsetTime -> org.hibernate.type.BasicTypeReference@4678da85
+""2025-10-23 07:28:00 Adding type registration OffsetTimeUtc -> org.hibernate.type.BasicTypeReference@1facc1a5
+""2025-10-23 07:28:00 Adding type registration OffsetTimeWithTimezone -> org.hibernate.type.BasicTypeReference@4e0a5f4c
+""2025-10-23 07:28:00 Adding type registration OffsetTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@1addb9f6
+""2025-10-23 07:28:00 Adding type registration ZonedDateTime -> org.hibernate.type.BasicTypeReference@1af1f4da
+""2025-10-23 07:28:00 Adding type registration java.time.ZonedDateTime -> org.hibernate.type.BasicTypeReference@1af1f4da
+""2025-10-23 07:28:00 Adding type registration ZonedDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@63a9bfc8
+""2025-10-23 07:28:00 Adding type registration ZonedDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@7f456cce
+""2025-10-23 07:28:00 Adding type registration date -> org.hibernate.type.BasicTypeReference@82068d9
+""2025-10-23 07:28:00 Adding type registration java.sql.Date -> org.hibernate.type.BasicTypeReference@82068d9
+""2025-10-23 07:28:00 Adding type registration time -> org.hibernate.type.BasicTypeReference@1de20a23
+""2025-10-23 07:28:00 Adding type registration java.sql.Time -> org.hibernate.type.BasicTypeReference@1de20a23
+""2025-10-23 07:28:00 Adding type registration timestamp -> org.hibernate.type.BasicTypeReference@331ba1a8
+""2025-10-23 07:28:00 Adding type registration java.sql.Timestamp -> org.hibernate.type.BasicTypeReference@331ba1a8
+""2025-10-23 07:28:00 Adding type registration java.util.Date -> org.hibernate.type.BasicTypeReference@331ba1a8
+""2025-10-23 07:28:00 Adding type registration calendar -> org.hibernate.type.BasicTypeReference@67ec8819
+""2025-10-23 07:28:00 Adding type registration java.util.Calendar -> org.hibernate.type.BasicTypeReference@67ec8819
+""2025-10-23 07:28:00 Adding type registration java.util.GregorianCalendar -> org.hibernate.type.BasicTypeReference@67ec8819
+""2025-10-23 07:28:00 Adding type registration calendar_date -> org.hibernate.type.BasicTypeReference@6c01429d
+""2025-10-23 07:28:00 Adding type registration calendar_time -> org.hibernate.type.BasicTypeReference@61bffe2c
+""2025-10-23 07:28:00 Adding type registration instant -> org.hibernate.type.BasicTypeReference@fc71552
+""2025-10-23 07:28:00 Adding type registration java.time.Instant -> org.hibernate.type.BasicTypeReference@fc71552
+""2025-10-23 07:28:00 Adding type registration uuid -> org.hibernate.type.BasicTypeReference@c68e8f3
+""2025-10-23 07:28:00 Adding type registration java.util.UUID -> org.hibernate.type.BasicTypeReference@c68e8f3
+""2025-10-23 07:28:00 Adding type registration pg-uuid -> org.hibernate.type.BasicTypeReference@c68e8f3
+""2025-10-23 07:28:00 Adding type registration uuid-binary -> org.hibernate.type.BasicTypeReference@6a9b4649
+""2025-10-23 07:28:00 Adding type registration uuid-char -> org.hibernate.type.BasicTypeReference@74cb9ba8
+""2025-10-23 07:28:00 Adding type registration class -> org.hibernate.type.BasicTypeReference@43117de6
+""2025-10-23 07:28:00 Adding type registration java.lang.Class -> org.hibernate.type.BasicTypeReference@43117de6
+""2025-10-23 07:28:00 Adding type registration currency -> org.hibernate.type.BasicTypeReference@8f53a07
+""2025-10-23 07:28:00 Adding type registration Currency -> org.hibernate.type.BasicTypeReference@8f53a07
+""2025-10-23 07:28:00 Adding type registration java.util.Currency -> org.hibernate.type.BasicTypeReference@8f53a07
+""2025-10-23 07:28:00 Adding type registration locale -> org.hibernate.type.BasicTypeReference@38ec9c5e
+""2025-10-23 07:28:00 Adding type registration java.util.Locale -> org.hibernate.type.BasicTypeReference@38ec9c5e
+""2025-10-23 07:28:00 Adding type registration serializable -> org.hibernate.type.BasicTypeReference@10d24630
+""2025-10-23 07:28:00 Adding type registration java.io.Serializable -> org.hibernate.type.BasicTypeReference@10d24630
+""2025-10-23 07:28:00 Adding type registration timezone -> org.hibernate.type.BasicTypeReference@5864e781
+""2025-10-23 07:28:00 Adding type registration java.util.TimeZone -> org.hibernate.type.BasicTypeReference@5864e781
+""2025-10-23 07:28:00 Adding type registration ZoneOffset -> org.hibernate.type.BasicTypeReference@79e0db88
+""2025-10-23 07:28:00 Adding type registration java.time.ZoneOffset -> org.hibernate.type.BasicTypeReference@79e0db88
+""2025-10-23 07:28:00 Adding type registration url -> org.hibernate.type.BasicTypeReference@2532b686
+""2025-10-23 07:28:00 Adding type registration java.net.URL -> org.hibernate.type.BasicTypeReference@2532b686
+""2025-10-23 07:28:00 Adding type registration vector -> org.hibernate.type.BasicTypeReference@27d387d6
+""2025-10-23 07:28:00 Adding type registration float_vector -> org.hibernate.type.BasicTypeReference@58742442
+""2025-10-23 07:28:00 Adding type registration double_vector -> org.hibernate.type.BasicTypeReference@2737885f
+""2025-10-23 07:28:00 Adding type registration byte_vector -> org.hibernate.type.BasicTypeReference@17818cb9
+""2025-10-23 07:28:00 Adding type registration row_version -> org.hibernate.type.BasicTypeReference@2c5754a8
+""2025-10-23 07:28:00 Adding type registration object -> org.hibernate.type.JavaObjectType@8bd299
+""2025-10-23 07:28:00 Adding type registration java.lang.Object -> org.hibernate.type.JavaObjectType@8bd299
+""2025-10-23 07:28:00 Adding type registration null -> org.hibernate.type.NullType@2502fe31
+""2025-10-23 07:28:00 Adding type registration imm_date -> org.hibernate.type.BasicTypeReference@5504b97c
+""2025-10-23 07:28:00 Adding type registration imm_time -> org.hibernate.type.BasicTypeReference@3a191a62
+""2025-10-23 07:28:00 Adding type registration imm_timestamp -> org.hibernate.type.BasicTypeReference@6f45c2a6
+""2025-10-23 07:28:00 Adding type registration imm_calendar -> org.hibernate.type.BasicTypeReference@5d844a09
+""2025-10-23 07:28:00 Adding type registration imm_calendar_date -> org.hibernate.type.BasicTypeReference@2dbbd79c
+""2025-10-23 07:28:00 Adding type registration imm_calendar_time -> org.hibernate.type.BasicTypeReference@5f030243
+""2025-10-23 07:28:00 Adding type registration imm_binary -> org.hibernate.type.BasicTypeReference@1e12bbf7
+""2025-10-23 07:28:00 Adding type registration imm_serializable -> org.hibernate.type.BasicTypeReference@61b97e3e
+""2025-10-23 07:28:01 HikariPool-1 - Starting...
+""2025-10-23 07:28:01 HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@334aaf1
+""2025-10-23 07:28:01 HikariPool-1 - Start completed.
+""2025-10-23 07:28:01 HHH10001005: Database info:
 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
 	Database driver: undefined/unknown
 	Database version: 8.0.42
@@ -152,207 +152,193 @@
 	Isolation level: undefined/unknown
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-""2025-10-18 19:15:23 addDescriptor(12, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@1dd509d3) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@3fdfc5e0)
-""2025-10-18 19:15:23 addDescriptor(-9, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@5c30bd47) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@497270d4)
-""2025-10-18 19:15:23 addDescriptor(-3, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@7c5c63b8) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@3ded5916)
-""2025-10-18 19:15:23 addDescriptor(4003, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@64ee0169) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@3e4039f0)
-""2025-10-18 19:15:23 addDescriptor(4001, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@219ecc23) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@76ec04ef)
-""2025-10-18 19:15:23 addDescriptor(4002, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@629da612) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@5dad8c08)
-""2025-10-18 19:15:23 addDescriptor(2004, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@a85ac4a) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@1c580a89)
-""2025-10-18 19:15:23 addDescriptor(2005, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@13fa8226) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@2206919d)
-""2025-10-18 19:15:23 addDescriptor(2011, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@5469e6b) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@5916d008)
-""2025-10-18 19:15:23 addDescriptor(NCharTypeDescriptor) replaced previous registration(CharTypeDescriptor)
-""2025-10-18 19:15:23 addDescriptor(NVarcharTypeDescriptor) replaced previous registration(VarcharTypeDescriptor)
-""2025-10-18 19:15:23 addDescriptor(LongNVarcharTypeDescriptor) replaced previous registration(LongVarcharTypeDescriptor)
-""2025-10-18 19:15:23 addDescriptor(NClobTypeDescriptor(DEFAULT)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
-""2025-10-18 19:15:23 Adding type registration null -> org.hibernate.type.NullType@12fae69f
-""2025-10-18 19:15:23 Type registration key [null] overrode previous entry : `org.hibernate.type.NullType@653357e0`
-""2025-10-18 19:15:23 Adding type registration org.hibernate.type.DurationType -> basicType@1(java.time.Duration,3015)
-""2025-10-18 19:15:23 Adding type registration Duration -> basicType@1(java.time.Duration,3015)
-""2025-10-18 19:15:23 Adding type registration java.time.Duration -> basicType@1(java.time.Duration,3015)
-""2025-10-18 19:15:23 Adding type registration org.hibernate.type.OffsetDateTimeType -> basicType@2(java.time.OffsetDateTime,3003)
-""2025-10-18 19:15:23 Adding type registration OffsetDateTime -> basicType@2(java.time.OffsetDateTime,3003)
-""2025-10-18 19:15:23 Adding type registration java.time.OffsetDateTime -> basicType@2(java.time.OffsetDateTime,3003)
-""2025-10-18 19:15:23 Adding type registration org.hibernate.type.ZonedDateTimeType -> basicType@3(java.time.ZonedDateTime,3003)
-""2025-10-18 19:15:23 Adding type registration ZonedDateTime -> basicType@3(java.time.ZonedDateTime,3003)
-""2025-10-18 19:15:23 Adding type registration java.time.ZonedDateTime -> basicType@3(java.time.ZonedDateTime,3003)
-""2025-10-18 19:15:23 Adding type registration org.hibernate.type.OffsetTimeType -> basicType@4(java.time.OffsetTime,3007)
-""2025-10-18 19:15:23 Adding type registration OffsetTime -> basicType@4(java.time.OffsetTime,3007)
-""2025-10-18 19:15:23 Adding type registration java.time.OffsetTime -> basicType@4(java.time.OffsetTime,3007)
-""2025-10-18 19:15:23 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@43007066] to MetadataBuildingContext [org.hibernate.boot.internal.MetadataBuildingContextRootImpl@19a73365]
-""2025-10-18 19:15:24 HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-""2025-10-18 19:15:24 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@43007066] to SessionFactoryImplementor [org.hibernate.internal.SessionFactoryImpl@79461981]
-""2025-10-18 19:15:24 Handling #sessionFactoryCreated from [org.hibernate.internal.SessionFactoryImpl@79461981] for TypeConfiguration
-""2025-10-18 19:15:24 Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
-""2025-10-18 19:15:24 spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-""2025-10-18 19:15:25 Started Md05Session12BaiTongHopNamingLoggingApplication in 6.523 seconds (process running for 7.569)
-""2025-10-18 19:19:42 Initializing Spring DispatcherServlet 'dispatcherServlet'
-""2025-10-18 19:19:42 un authentication JWT strings must contain exactly 2 period characters. Found: 4
-""2025-10-18 19:19:43 theem thanh cong
-""2025-10-18 19:19:58 un authentication JWT strings must contain exactly 2 period characters. Found: 4
-""2025-10-18 19:19:59 login thanh cong
-""2025-10-18 19:21:54 them ticket thanh cong!
-""2025-10-18 19:22:18 update ma id ' 1 ' thanh cong !
-""2025-10-18 19:22:32 lay danh sach thanh cong
-""2025-10-18 19:22:32 Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
-	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
-	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
-
-""2025-10-18 19:23:56 them ticket thanh cong!
-""2025-10-18 19:24:02 them ticket thanh cong!
-""2025-10-18 19:24:10 lay danh sach thanh cong
-""2025-10-18 19:25:20 delete ma id ' 3 ' thanh cong !
-""2025-10-18 19:26:22 Handling #sessionFactoryClosed from [org.hibernate.internal.SessionFactoryImpl@79461981] for TypeConfiguration
-""2025-10-18 19:26:22 Un-scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration$Scope@775a138c] from SessionFactory [org.hibernate.internal.SessionFactoryImpl@79461981]
-""2025-10-18 19:26:22 HikariPool-1 - Shutdown initiated...
-""2025-10-18 19:26:22 HikariPool-1 - Shutdown completed.
-""2025-10-18 19:30:43 Starting Md05Session12BaiTongHopNamingLoggingApplication using Java 17.0.15 with PID 22904 (C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging\build\classes\java\main started by phamn in C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging)
-""2025-10-18 19:30:43 No active profile set, falling back to 1 default profile: "default"
-""2025-10-18 19:30:46 Starting service [Tomcat]
-""2025-10-18 19:30:46 Starting Servlet engine: [Apache Tomcat/10.1.46]
-""2025-10-18 19:30:46 Initializing Spring embedded WebApplicationContext
-""2025-10-18 19:30:46 HHH000204: Processing PersistenceUnitInfo [name: default]
-""2025-10-18 19:30:46 HHH000412: Hibernate ORM core version 6.6.29.Final
-""2025-10-18 19:30:46 HHH000026: Second-level cache disabled
-""2025-10-18 19:30:46 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@3919ab9b
-""2025-10-18 19:30:46 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@3919ab9b
-""2025-10-18 19:30:46 Adding type registration java.lang.Boolean -> org.hibernate.type.BasicTypeReference@3919ab9b
-""2025-10-18 19:30:46 Adding type registration numeric_boolean -> org.hibernate.type.BasicTypeReference@20336f20
-""2025-10-18 19:30:46 Adding type registration org.hibernate.type.NumericBooleanConverter -> org.hibernate.type.BasicTypeReference@20336f20
-""2025-10-18 19:30:46 Adding type registration true_false -> org.hibernate.type.BasicTypeReference@d3cf718
-""2025-10-18 19:30:46 Adding type registration org.hibernate.type.TrueFalseConverter -> org.hibernate.type.BasicTypeReference@d3cf718
-""2025-10-18 19:30:46 Adding type registration yes_no -> org.hibernate.type.BasicTypeReference@40df022
-""2025-10-18 19:30:46 Adding type registration org.hibernate.type.YesNoConverter -> org.hibernate.type.BasicTypeReference@40df022
-""2025-10-18 19:30:46 Adding type registration byte -> org.hibernate.type.BasicTypeReference@70bcc64b
-""2025-10-18 19:30:46 Adding type registration byte -> org.hibernate.type.BasicTypeReference@70bcc64b
-""2025-10-18 19:30:46 Adding type registration java.lang.Byte -> org.hibernate.type.BasicTypeReference@70bcc64b
-""2025-10-18 19:30:46 Adding type registration binary -> org.hibernate.type.BasicTypeReference@4b4dfd13
-""2025-10-18 19:30:46 Adding type registration byte[] -> org.hibernate.type.BasicTypeReference@4b4dfd13
-""2025-10-18 19:30:46 Adding type registration [B -> org.hibernate.type.BasicTypeReference@4b4dfd13
-""2025-10-18 19:30:46 Adding type registration binary_wrapper -> org.hibernate.type.BasicTypeReference@5c5c363e
-""2025-10-18 19:30:46 Adding type registration wrapper-binary -> org.hibernate.type.BasicTypeReference@5c5c363e
-""2025-10-18 19:30:46 Adding type registration image -> org.hibernate.type.BasicTypeReference@78ddedc3
-""2025-10-18 19:30:46 Adding type registration blob -> org.hibernate.type.BasicTypeReference@437f0462
-""2025-10-18 19:30:46 Adding type registration java.sql.Blob -> org.hibernate.type.BasicTypeReference@437f0462
-""2025-10-18 19:30:46 Adding type registration materialized_blob -> org.hibernate.type.BasicTypeReference@28ad9219
-""2025-10-18 19:30:46 Adding type registration materialized_blob_wrapper -> org.hibernate.type.BasicTypeReference@157dacf4
-""2025-10-18 19:30:46 Adding type registration short -> org.hibernate.type.BasicTypeReference@2d9f86d
-""2025-10-18 19:30:46 Adding type registration short -> org.hibernate.type.BasicTypeReference@2d9f86d
-""2025-10-18 19:30:46 Adding type registration java.lang.Short -> org.hibernate.type.BasicTypeReference@2d9f86d
-""2025-10-18 19:30:46 Adding type registration integer -> org.hibernate.type.BasicTypeReference@393ea040
-""2025-10-18 19:30:46 Adding type registration int -> org.hibernate.type.BasicTypeReference@393ea040
-""2025-10-18 19:30:46 Adding type registration java.lang.Integer -> org.hibernate.type.BasicTypeReference@393ea040
-""2025-10-18 19:30:46 Adding type registration long -> org.hibernate.type.BasicTypeReference@7dc7c024
-""2025-10-18 19:30:46 Adding type registration long -> org.hibernate.type.BasicTypeReference@7dc7c024
-""2025-10-18 19:30:46 Adding type registration java.lang.Long -> org.hibernate.type.BasicTypeReference@7dc7c024
-""2025-10-18 19:30:46 Adding type registration float -> org.hibernate.type.BasicTypeReference@5a5c964
-""2025-10-18 19:30:46 Adding type registration float -> org.hibernate.type.BasicTypeReference@5a5c964
-""2025-10-18 19:30:46 Adding type registration java.lang.Float -> org.hibernate.type.BasicTypeReference@5a5c964
-""2025-10-18 19:30:46 Adding type registration double -> org.hibernate.type.BasicTypeReference@48f2532d
-""2025-10-18 19:30:46 Adding type registration double -> org.hibernate.type.BasicTypeReference@48f2532d
-""2025-10-18 19:30:46 Adding type registration java.lang.Double -> org.hibernate.type.BasicTypeReference@48f2532d
-""2025-10-18 19:30:46 Adding type registration big_integer -> org.hibernate.type.BasicTypeReference@402d6d3
-""2025-10-18 19:30:46 Adding type registration java.math.BigInteger -> org.hibernate.type.BasicTypeReference@402d6d3
-""2025-10-18 19:30:46 Adding type registration big_decimal -> org.hibernate.type.BasicTypeReference@4707f097
-""2025-10-18 19:30:46 Adding type registration java.math.BigDecimal -> org.hibernate.type.BasicTypeReference@4707f097
-""2025-10-18 19:30:46 Adding type registration character -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:30:46 Adding type registration char -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:30:46 Adding type registration java.lang.Character -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:30:46 Adding type registration character_nchar -> org.hibernate.type.BasicTypeReference@3673b264
-""2025-10-18 19:30:46 Adding type registration string -> org.hibernate.type.BasicTypeReference@24d54e37
-""2025-10-18 19:30:46 Adding type registration java.lang.String -> org.hibernate.type.BasicTypeReference@24d54e37
-""2025-10-18 19:30:46 Adding type registration nstring -> org.hibernate.type.BasicTypeReference@5cae8172
-""2025-10-18 19:30:46 Adding type registration characters -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:30:46 Adding type registration char[] -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:30:46 Adding type registration [C -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:30:46 Adding type registration wrapper-characters -> org.hibernate.type.BasicTypeReference@ca3fe29
-""2025-10-18 19:30:46 Adding type registration text -> org.hibernate.type.BasicTypeReference@289ad7c
-""2025-10-18 19:30:46 Adding type registration ntext -> org.hibernate.type.BasicTypeReference@2a84094e
-""2025-10-18 19:30:46 Adding type registration clob -> org.hibernate.type.BasicTypeReference@494eadb4
-""2025-10-18 19:30:46 Adding type registration java.sql.Clob -> org.hibernate.type.BasicTypeReference@494eadb4
-""2025-10-18 19:30:46 Adding type registration nclob -> org.hibernate.type.BasicTypeReference@5a0f5002
-""2025-10-18 19:30:46 Adding type registration java.sql.NClob -> org.hibernate.type.BasicTypeReference@5a0f5002
-""2025-10-18 19:30:46 Adding type registration materialized_clob -> org.hibernate.type.BasicTypeReference@1522e472
-""2025-10-18 19:30:46 Adding type registration materialized_clob_char_array -> org.hibernate.type.BasicTypeReference@1fe651e1
-""2025-10-18 19:30:46 Adding type registration materialized_clob_character_array -> org.hibernate.type.BasicTypeReference@23797ca4
-""2025-10-18 19:30:46 Adding type registration materialized_nclob -> org.hibernate.type.BasicTypeReference@356a789
-""2025-10-18 19:30:46 Adding type registration materialized_nclob_character_array -> org.hibernate.type.BasicTypeReference@155d2e5
-""2025-10-18 19:30:46 Adding type registration materialized_nclob_char_array -> org.hibernate.type.BasicTypeReference@2c11e277
-""2025-10-18 19:30:46 Adding type registration Duration -> org.hibernate.type.BasicTypeReference@44e5270d
-""2025-10-18 19:30:46 Adding type registration java.time.Duration -> org.hibernate.type.BasicTypeReference@44e5270d
-""2025-10-18 19:30:46 Adding type registration LocalDateTime -> org.hibernate.type.BasicTypeReference@7239aaf7
-""2025-10-18 19:30:46 Adding type registration java.time.LocalDateTime -> org.hibernate.type.BasicTypeReference@7239aaf7
-""2025-10-18 19:30:46 Adding type registration LocalDate -> org.hibernate.type.BasicTypeReference@5d548caf
-""2025-10-18 19:30:46 Adding type registration java.time.LocalDate -> org.hibernate.type.BasicTypeReference@5d548caf
-""2025-10-18 19:30:46 Adding type registration LocalTime -> org.hibernate.type.BasicTypeReference@7ef5df28
-""2025-10-18 19:30:46 Adding type registration java.time.LocalTime -> org.hibernate.type.BasicTypeReference@7ef5df28
-""2025-10-18 19:30:46 Adding type registration OffsetDateTime -> org.hibernate.type.BasicTypeReference@134552b4
-""2025-10-18 19:30:46 Adding type registration java.time.OffsetDateTime -> org.hibernate.type.BasicTypeReference@134552b4
-""2025-10-18 19:30:46 Adding type registration OffsetDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@2c143c39
-""2025-10-18 19:30:46 Adding type registration OffsetDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@55dcece0
-""2025-10-18 19:30:46 Adding type registration OffsetTime -> org.hibernate.type.BasicTypeReference@58075ec
-""2025-10-18 19:30:46 Adding type registration java.time.OffsetTime -> org.hibernate.type.BasicTypeReference@58075ec
-""2025-10-18 19:30:46 Adding type registration OffsetTimeUtc -> org.hibernate.type.BasicTypeReference@3ce9571a
-""2025-10-18 19:30:46 Adding type registration OffsetTimeWithTimezone -> org.hibernate.type.BasicTypeReference@3111414a
-""2025-10-18 19:30:46 Adding type registration OffsetTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@3180064
-""2025-10-18 19:30:46 Adding type registration ZonedDateTime -> org.hibernate.type.BasicTypeReference@5313afe
-""2025-10-18 19:30:46 Adding type registration java.time.ZonedDateTime -> org.hibernate.type.BasicTypeReference@5313afe
-""2025-10-18 19:30:46 Adding type registration ZonedDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@7396ecc5
-""2025-10-18 19:30:46 Adding type registration ZonedDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@48b6f8ec
-""2025-10-18 19:30:46 Adding type registration date -> org.hibernate.type.BasicTypeReference@b6edabe
-""2025-10-18 19:30:46 Adding type registration java.sql.Date -> org.hibernate.type.BasicTypeReference@b6edabe
-""2025-10-18 19:30:46 Adding type registration time -> org.hibernate.type.BasicTypeReference@704f7e7
-""2025-10-18 19:30:46 Adding type registration java.sql.Time -> org.hibernate.type.BasicTypeReference@704f7e7
-""2025-10-18 19:30:46 Adding type registration timestamp -> org.hibernate.type.BasicTypeReference@43b0d306
-""2025-10-18 19:30:46 Adding type registration java.sql.Timestamp -> org.hibernate.type.BasicTypeReference@43b0d306
-""2025-10-18 19:30:46 Adding type registration java.util.Date -> org.hibernate.type.BasicTypeReference@43b0d306
-""2025-10-18 19:30:46 Adding type registration calendar -> org.hibernate.type.BasicTypeReference@3cbe2204
-""2025-10-18 19:30:46 Adding type registration java.util.Calendar -> org.hibernate.type.BasicTypeReference@3cbe2204
-""2025-10-18 19:30:46 Adding type registration java.util.GregorianCalendar -> org.hibernate.type.BasicTypeReference@3cbe2204
-""2025-10-18 19:30:46 Adding type registration calendar_date -> org.hibernate.type.BasicTypeReference@4178a407
-""2025-10-18 19:30:46 Adding type registration calendar_time -> org.hibernate.type.BasicTypeReference@6163c800
-""2025-10-18 19:30:46 Adding type registration instant -> org.hibernate.type.BasicTypeReference@240e0fc9
-""2025-10-18 19:30:46 Adding type registration java.time.Instant -> org.hibernate.type.BasicTypeReference@240e0fc9
-""2025-10-18 19:30:46 Adding type registration uuid -> org.hibernate.type.BasicTypeReference@69eda74e
-""2025-10-18 19:30:46 Adding type registration java.util.UUID -> org.hibernate.type.BasicTypeReference@69eda74e
-""2025-10-18 19:30:46 Adding type registration pg-uuid -> org.hibernate.type.BasicTypeReference@69eda74e
-""2025-10-18 19:30:46 Adding type registration uuid-binary -> org.hibernate.type.BasicTypeReference@6db16ee8
-""2025-10-18 19:30:46 Adding type registration uuid-char -> org.hibernate.type.BasicTypeReference@12ed8896
-""2025-10-18 19:30:46 Adding type registration class -> org.hibernate.type.BasicTypeReference@46c9bd45
-""2025-10-18 19:30:46 Adding type registration java.lang.Class -> org.hibernate.type.BasicTypeReference@46c9bd45
-""2025-10-18 19:30:46 Adding type registration currency -> org.hibernate.type.BasicTypeReference@421ab505
-""2025-10-18 19:30:46 Adding type registration Currency -> org.hibernate.type.BasicTypeReference@421ab505
-""2025-10-18 19:30:46 Adding type registration java.util.Currency -> org.hibernate.type.BasicTypeReference@421ab505
-""2025-10-18 19:30:46 Adding type registration locale -> org.hibernate.type.BasicTypeReference@243a5580
-""2025-10-18 19:30:46 Adding type registration java.util.Locale -> org.hibernate.type.BasicTypeReference@243a5580
-""2025-10-18 19:30:46 Adding type registration serializable -> org.hibernate.type.BasicTypeReference@5aedd0a9
-""2025-10-18 19:30:46 Adding type registration java.io.Serializable -> org.hibernate.type.BasicTypeReference@5aedd0a9
-""2025-10-18 19:30:46 Adding type registration timezone -> org.hibernate.type.BasicTypeReference@51c57d24
-""2025-10-18 19:30:46 Adding type registration java.util.TimeZone -> org.hibernate.type.BasicTypeReference@51c57d24
-""2025-10-18 19:30:46 Adding type registration ZoneOffset -> org.hibernate.type.BasicTypeReference@46e04884
-""2025-10-18 19:30:46 Adding type registration java.time.ZoneOffset -> org.hibernate.type.BasicTypeReference@46e04884
-""2025-10-18 19:30:46 Adding type registration url -> org.hibernate.type.BasicTypeReference@3000838d
-""2025-10-18 19:30:46 Adding type registration java.net.URL -> org.hibernate.type.BasicTypeReference@3000838d
-""2025-10-18 19:30:46 Adding type registration vector -> org.hibernate.type.BasicTypeReference@4dc75bc
-""2025-10-18 19:30:46 Adding type registration float_vector -> org.hibernate.type.BasicTypeReference@7e0a145e
-""2025-10-18 19:30:46 Adding type registration double_vector -> org.hibernate.type.BasicTypeReference@3aead773
-""2025-10-18 19:30:46 Adding type registration byte_vector -> org.hibernate.type.BasicTypeReference@ec22748
-""2025-10-18 19:30:46 Adding type registration row_version -> org.hibernate.type.BasicTypeReference@69d4c2b9
-""2025-10-18 19:30:46 Adding type registration object -> org.hibernate.type.JavaObjectType@17818cb9
-""2025-10-18 19:30:46 Adding type registration java.lang.Object -> org.hibernate.type.JavaObjectType@17818cb9
-""2025-10-18 19:30:46 Adding type registration null -> org.hibernate.type.NullType@1dfb6432
-""2025-10-18 19:30:46 Adding type registration imm_date -> org.hibernate.type.BasicTypeReference@77fceabe
-""2025-10-18 19:30:46 Adding type registration imm_time -> org.hibernate.type.BasicTypeReference@668125c9
-""2025-10-18 19:30:46 Adding type registration imm_timestamp -> org.hibernate.type.BasicTypeReference@6cc1f4af
-""2025-10-18 19:30:46 Adding type registration imm_calendar -> org.hibernate.type.BasicTypeReference@2addc7f1
-""2025-10-18 19:30:46 Adding type registration imm_calendar_date -> org.hibernate.type.BasicTypeReference@3ae4710e
-""2025-10-18 19:30:46 Adding type registration imm_calendar_time -> org.hibernate.type.BasicTypeReference@55a4a4f6
-""2025-10-18 19:30:46 Adding type registration imm_binary -> org.hibernate.type.BasicTypeReference@36234661
-""2025-10-18 19:30:46 Adding type registration imm_serializable -> org.hibernate.type.BasicTypeReference@7205fd1b
-""2025-10-18 19:30:47 HikariPool-1 - Starting...
-""2025-10-18 19:30:47 HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@297096a4
-""2025-10-18 19:30:47 HikariPool-1 - Start completed.
-""2025-10-18 19:30:47 HHH10001005: Database info:
+""2025-10-23 07:28:01 addDescriptor(12, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@3821ebb2) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@23ac0594)
+""2025-10-23 07:28:01 addDescriptor(-9, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@d474f0e) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@41020a97)
+""2025-10-23 07:28:01 addDescriptor(-3, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@76c9157e) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@350a3e96)
+""2025-10-23 07:28:01 addDescriptor(4003, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@2023806) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@5385dc63)
+""2025-10-23 07:28:01 addDescriptor(4001, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@6dd94188) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@9432c2b)
+""2025-10-23 07:28:01 addDescriptor(4002, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@1a92f70d) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@670946f8)
+""2025-10-23 07:28:01 addDescriptor(2004, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@40fb9e90) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@5049c0d0)
+""2025-10-23 07:28:01 addDescriptor(2005, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@5d6e6f4b) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@707dcc98)
+""2025-10-23 07:28:01 addDescriptor(2011, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@6ceec319) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@723fc114)
+""2025-10-23 07:28:01 addDescriptor(NCharTypeDescriptor) replaced previous registration(CharTypeDescriptor)
+""2025-10-23 07:28:01 addDescriptor(NVarcharTypeDescriptor) replaced previous registration(VarcharTypeDescriptor)
+""2025-10-23 07:28:01 addDescriptor(LongNVarcharTypeDescriptor) replaced previous registration(LongVarcharTypeDescriptor)
+""2025-10-23 07:28:01 addDescriptor(NClobTypeDescriptor(DEFAULT)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
+""2025-10-23 07:28:01 Adding type registration null -> org.hibernate.type.NullType@71980190
+""2025-10-23 07:28:01 Type registration key [null] overrode previous entry : `org.hibernate.type.NullType@2502fe31`
+""2025-10-23 07:28:01 Adding type registration org.hibernate.type.DurationType -> basicType@1(java.time.Duration,3015)
+""2025-10-23 07:28:01 Adding type registration Duration -> basicType@1(java.time.Duration,3015)
+""2025-10-23 07:28:01 Adding type registration java.time.Duration -> basicType@1(java.time.Duration,3015)
+""2025-10-23 07:28:01 Adding type registration org.hibernate.type.OffsetDateTimeType -> basicType@2(java.time.OffsetDateTime,3003)
+""2025-10-23 07:28:01 Adding type registration OffsetDateTime -> basicType@2(java.time.OffsetDateTime,3003)
+""2025-10-23 07:28:01 Adding type registration java.time.OffsetDateTime -> basicType@2(java.time.OffsetDateTime,3003)
+""2025-10-23 07:28:01 Adding type registration org.hibernate.type.ZonedDateTimeType -> basicType@3(java.time.ZonedDateTime,3003)
+""2025-10-23 07:28:01 Adding type registration ZonedDateTime -> basicType@3(java.time.ZonedDateTime,3003)
+""2025-10-23 07:28:01 Adding type registration java.time.ZonedDateTime -> basicType@3(java.time.ZonedDateTime,3003)
+""2025-10-23 07:28:01 Adding type registration org.hibernate.type.OffsetTimeType -> basicType@4(java.time.OffsetTime,3007)
+""2025-10-23 07:28:01 Adding type registration OffsetTime -> basicType@4(java.time.OffsetTime,3007)
+""2025-10-23 07:28:01 Adding type registration java.time.OffsetTime -> basicType@4(java.time.OffsetTime,3007)
+""2025-10-23 07:28:01 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@3d67f166] to MetadataBuildingContext [org.hibernate.boot.internal.MetadataBuildingContextRootImpl@326f58c5]
+""2025-10-23 07:28:02 HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+""2025-10-23 07:28:02 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@3d67f166] to SessionFactoryImplementor [org.hibernate.internal.SessionFactoryImpl@3f87fca]
+""2025-10-23 07:28:02 Handling #sessionFactoryCreated from [org.hibernate.internal.SessionFactoryImpl@3f87fca] for TypeConfiguration
+""2025-10-23 07:28:03 Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+""2025-10-23 07:28:03 spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+""2025-10-23 07:28:03 Started Md05Session12BaiTongHopNamingLoggingApplication in 5.919 seconds (process running for 6.986)
+""2025-10-23 07:31:04 Initializing Spring DispatcherServlet 'dispatcherServlet'
+""2025-10-23 07:31:05 login thanh cong
+""2025-10-23 07:38:23 Handling #sessionFactoryClosed from [org.hibernate.internal.SessionFactoryImpl@3f87fca] for TypeConfiguration
+""2025-10-23 07:38:23 Un-scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration$Scope@e492261] from SessionFactory [org.hibernate.internal.SessionFactoryImpl@3f87fca]
+""2025-10-23 07:38:23 HikariPool-1 - Shutdown initiated...
+""2025-10-23 07:38:23 HikariPool-1 - Shutdown completed.
+""2025-10-23 19:47:10 Starting Md05Session12BaiTongHopNamingLoggingApplication using Java 17.0.15 with PID 17044 (C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging\build\classes\java\main started by phamn in C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging)
+""2025-10-23 19:47:10 No active profile set, falling back to 1 default profile: "default"
+""2025-10-23 19:47:12 Starting service [Tomcat]
+""2025-10-23 19:47:12 Starting Servlet engine: [Apache Tomcat/10.1.46]
+""2025-10-23 19:47:12 Initializing Spring embedded WebApplicationContext
+""2025-10-23 19:47:12 HHH000204: Processing PersistenceUnitInfo [name: default]
+""2025-10-23 19:47:12 HHH000412: Hibernate ORM core version 6.6.29.Final
+""2025-10-23 19:47:12 HHH000026: Second-level cache disabled
+""2025-10-23 19:47:13 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@3c918e1d
+""2025-10-23 19:47:13 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@3c918e1d
+""2025-10-23 19:47:13 Adding type registration java.lang.Boolean -> org.hibernate.type.BasicTypeReference@3c918e1d
+""2025-10-23 19:47:13 Adding type registration numeric_boolean -> org.hibernate.type.BasicTypeReference@3712602a
+""2025-10-23 19:47:13 Adding type registration org.hibernate.type.NumericBooleanConverter -> org.hibernate.type.BasicTypeReference@3712602a
+""2025-10-23 19:47:13 Adding type registration true_false -> org.hibernate.type.BasicTypeReference@18621ead
+""2025-10-23 19:47:13 Adding type registration org.hibernate.type.TrueFalseConverter -> org.hibernate.type.BasicTypeReference@18621ead
+""2025-10-23 19:47:13 Adding type registration yes_no -> org.hibernate.type.BasicTypeReference@5cf6da2b
+""2025-10-23 19:47:13 Adding type registration org.hibernate.type.YesNoConverter -> org.hibernate.type.BasicTypeReference@5cf6da2b
+""2025-10-23 19:47:13 Adding type registration byte -> org.hibernate.type.BasicTypeReference@6ca746ce
+""2025-10-23 19:47:13 Adding type registration byte -> org.hibernate.type.BasicTypeReference@6ca746ce
+""2025-10-23 19:47:13 Adding type registration java.lang.Byte -> org.hibernate.type.BasicTypeReference@6ca746ce
+""2025-10-23 19:47:13 Adding type registration binary -> org.hibernate.type.BasicTypeReference@48106840
+""2025-10-23 19:47:13 Adding type registration byte[] -> org.hibernate.type.BasicTypeReference@48106840
+""2025-10-23 19:47:13 Adding type registration [B -> org.hibernate.type.BasicTypeReference@48106840
+""2025-10-23 19:47:13 Adding type registration binary_wrapper -> org.hibernate.type.BasicTypeReference@7c859f81
+""2025-10-23 19:47:13 Adding type registration wrapper-binary -> org.hibernate.type.BasicTypeReference@7c859f81
+""2025-10-23 19:47:13 Adding type registration image -> org.hibernate.type.BasicTypeReference@379caa39
+""2025-10-23 19:47:13 Adding type registration blob -> org.hibernate.type.BasicTypeReference@b2b7f0b
+""2025-10-23 19:47:13 Adding type registration java.sql.Blob -> org.hibernate.type.BasicTypeReference@b2b7f0b
+""2025-10-23 19:47:13 Adding type registration materialized_blob -> org.hibernate.type.BasicTypeReference@30bb60ea
+""2025-10-23 19:47:13 Adding type registration materialized_blob_wrapper -> org.hibernate.type.BasicTypeReference@609288eb
+""2025-10-23 19:47:13 Adding type registration short -> org.hibernate.type.BasicTypeReference@328d2ba2
+""2025-10-23 19:47:13 Adding type registration short -> org.hibernate.type.BasicTypeReference@328d2ba2
+""2025-10-23 19:47:13 Adding type registration java.lang.Short -> org.hibernate.type.BasicTypeReference@328d2ba2
+""2025-10-23 19:47:13 Adding type registration integer -> org.hibernate.type.BasicTypeReference@620ec9df
+""2025-10-23 19:47:13 Adding type registration int -> org.hibernate.type.BasicTypeReference@620ec9df
+""2025-10-23 19:47:13 Adding type registration java.lang.Integer -> org.hibernate.type.BasicTypeReference@620ec9df
+""2025-10-23 19:47:13 Adding type registration long -> org.hibernate.type.BasicTypeReference@9595944
+""2025-10-23 19:47:13 Adding type registration long -> org.hibernate.type.BasicTypeReference@9595944
+""2025-10-23 19:47:13 Adding type registration java.lang.Long -> org.hibernate.type.BasicTypeReference@9595944
+""2025-10-23 19:47:13 Adding type registration float -> org.hibernate.type.BasicTypeReference@7d785d54
+""2025-10-23 19:47:13 Adding type registration float -> org.hibernate.type.BasicTypeReference@7d785d54
+""2025-10-23 19:47:13 Adding type registration java.lang.Float -> org.hibernate.type.BasicTypeReference@7d785d54
+""2025-10-23 19:47:13 Adding type registration double -> org.hibernate.type.BasicTypeReference@2673a962
+""2025-10-23 19:47:13 Adding type registration double -> org.hibernate.type.BasicTypeReference@2673a962
+""2025-10-23 19:47:13 Adding type registration java.lang.Double -> org.hibernate.type.BasicTypeReference@2673a962
+""2025-10-23 19:47:13 Adding type registration big_integer -> org.hibernate.type.BasicTypeReference@32a7dc42
+""2025-10-23 19:47:13 Adding type registration java.math.BigInteger -> org.hibernate.type.BasicTypeReference@32a7dc42
+""2025-10-23 19:47:13 Adding type registration big_decimal -> org.hibernate.type.BasicTypeReference@71f7202b
+""2025-10-23 19:47:13 Adding type registration java.math.BigDecimal -> org.hibernate.type.BasicTypeReference@71f7202b
+""2025-10-23 19:47:13 Adding type registration character -> org.hibernate.type.BasicTypeReference@4e5a41bc
+""2025-10-23 19:47:13 Adding type registration char -> org.hibernate.type.BasicTypeReference@4e5a41bc
+""2025-10-23 19:47:13 Adding type registration java.lang.Character -> org.hibernate.type.BasicTypeReference@4e5a41bc
+""2025-10-23 19:47:13 Adding type registration character_nchar -> org.hibernate.type.BasicTypeReference@75d9c9ac
+""2025-10-23 19:47:13 Adding type registration string -> org.hibernate.type.BasicTypeReference@79105e99
+""2025-10-23 19:47:13 Adding type registration java.lang.String -> org.hibernate.type.BasicTypeReference@79105e99
+""2025-10-23 19:47:13 Adding type registration nstring -> org.hibernate.type.BasicTypeReference@312edfe8
+""2025-10-23 19:47:13 Adding type registration characters -> org.hibernate.type.BasicTypeReference@2de53fd0
+""2025-10-23 19:47:13 Adding type registration char[] -> org.hibernate.type.BasicTypeReference@2de53fd0
+""2025-10-23 19:47:13 Adding type registration [C -> org.hibernate.type.BasicTypeReference@2de53fd0
+""2025-10-23 19:47:13 Adding type registration wrapper-characters -> org.hibernate.type.BasicTypeReference@164a0769
+""2025-10-23 19:47:13 Adding type registration text -> org.hibernate.type.BasicTypeReference@6d5577af
+""2025-10-23 19:47:13 Adding type registration ntext -> org.hibernate.type.BasicTypeReference@2a432472
+""2025-10-23 19:47:13 Adding type registration clob -> org.hibernate.type.BasicTypeReference@2e5c8555
+""2025-10-23 19:47:13 Adding type registration java.sql.Clob -> org.hibernate.type.BasicTypeReference@2e5c8555
+""2025-10-23 19:47:13 Adding type registration nclob -> org.hibernate.type.BasicTypeReference@686bbeb8
+""2025-10-23 19:47:13 Adding type registration java.sql.NClob -> org.hibernate.type.BasicTypeReference@686bbeb8
+""2025-10-23 19:47:13 Adding type registration materialized_clob -> org.hibernate.type.BasicTypeReference@2ec55415
+""2025-10-23 19:47:13 Adding type registration materialized_clob_char_array -> org.hibernate.type.BasicTypeReference@1d96850b
+""2025-10-23 19:47:13 Adding type registration materialized_clob_character_array -> org.hibernate.type.BasicTypeReference@572addc1
+""2025-10-23 19:47:13 Adding type registration materialized_nclob -> org.hibernate.type.BasicTypeReference@628127e2
+""2025-10-23 19:47:13 Adding type registration materialized_nclob_character_array -> org.hibernate.type.BasicTypeReference@66e0a25b
+""2025-10-23 19:47:13 Adding type registration materialized_nclob_char_array -> org.hibernate.type.BasicTypeReference@4ff7dd51
+""2025-10-23 19:47:13 Adding type registration Duration -> org.hibernate.type.BasicTypeReference@4eb2c5bb
+""2025-10-23 19:47:13 Adding type registration java.time.Duration -> org.hibernate.type.BasicTypeReference@4eb2c5bb
+""2025-10-23 19:47:13 Adding type registration LocalDateTime -> org.hibernate.type.BasicTypeReference@25e755b8
+""2025-10-23 19:47:13 Adding type registration java.time.LocalDateTime -> org.hibernate.type.BasicTypeReference@25e755b8
+""2025-10-23 19:47:13 Adding type registration LocalDate -> org.hibernate.type.BasicTypeReference@46f6d925
+""2025-10-23 19:47:13 Adding type registration java.time.LocalDate -> org.hibernate.type.BasicTypeReference@46f6d925
+""2025-10-23 19:47:13 Adding type registration LocalTime -> org.hibernate.type.BasicTypeReference@371a89ff
+""2025-10-23 19:47:13 Adding type registration java.time.LocalTime -> org.hibernate.type.BasicTypeReference@371a89ff
+""2025-10-23 19:47:13 Adding type registration OffsetDateTime -> org.hibernate.type.BasicTypeReference@6fdd0dba
+""2025-10-23 19:47:13 Adding type registration java.time.OffsetDateTime -> org.hibernate.type.BasicTypeReference@6fdd0dba
+""2025-10-23 19:47:13 Adding type registration OffsetDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@7088df6c
+""2025-10-23 19:47:13 Adding type registration OffsetDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@c71fa9
+""2025-10-23 19:47:13 Adding type registration OffsetTime -> org.hibernate.type.BasicTypeReference@63713b3f
+""2025-10-23 19:47:13 Adding type registration java.time.OffsetTime -> org.hibernate.type.BasicTypeReference@63713b3f
+""2025-10-23 19:47:13 Adding type registration OffsetTimeUtc -> org.hibernate.type.BasicTypeReference@64464a36
+""2025-10-23 19:47:13 Adding type registration OffsetTimeWithTimezone -> org.hibernate.type.BasicTypeReference@52038a6d
+""2025-10-23 19:47:13 Adding type registration OffsetTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@6a01edd3
+""2025-10-23 19:47:13 Adding type registration ZonedDateTime -> org.hibernate.type.BasicTypeReference@c38b6f
+""2025-10-23 19:47:13 Adding type registration java.time.ZonedDateTime -> org.hibernate.type.BasicTypeReference@c38b6f
+""2025-10-23 19:47:13 Adding type registration ZonedDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@568266bb
+""2025-10-23 19:47:13 Adding type registration ZonedDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@189cdee4
+""2025-10-23 19:47:13 Adding type registration date -> org.hibernate.type.BasicTypeReference@7d96c751
+""2025-10-23 19:47:13 Adding type registration java.sql.Date -> org.hibernate.type.BasicTypeReference@7d96c751
+""2025-10-23 19:47:13 Adding type registration time -> org.hibernate.type.BasicTypeReference@6112a37f
+""2025-10-23 19:47:13 Adding type registration java.sql.Time -> org.hibernate.type.BasicTypeReference@6112a37f
+""2025-10-23 19:47:13 Adding type registration timestamp -> org.hibernate.type.BasicTypeReference@24e0a658
+""2025-10-23 19:47:13 Adding type registration java.sql.Timestamp -> org.hibernate.type.BasicTypeReference@24e0a658
+""2025-10-23 19:47:13 Adding type registration java.util.Date -> org.hibernate.type.BasicTypeReference@24e0a658
+""2025-10-23 19:47:13 Adding type registration calendar -> org.hibernate.type.BasicTypeReference@5a7537de
+""2025-10-23 19:47:13 Adding type registration java.util.Calendar -> org.hibernate.type.BasicTypeReference@5a7537de
+""2025-10-23 19:47:13 Adding type registration java.util.GregorianCalendar -> org.hibernate.type.BasicTypeReference@5a7537de
+""2025-10-23 19:47:13 Adding type registration calendar_date -> org.hibernate.type.BasicTypeReference@1112cf8e
+""2025-10-23 19:47:13 Adding type registration calendar_time -> org.hibernate.type.BasicTypeReference@65ef9f88
+""2025-10-23 19:47:13 Adding type registration instant -> org.hibernate.type.BasicTypeReference@441c370b
+""2025-10-23 19:47:13 Adding type registration java.time.Instant -> org.hibernate.type.BasicTypeReference@441c370b
+""2025-10-23 19:47:13 Adding type registration uuid -> org.hibernate.type.BasicTypeReference@37a42391
+""2025-10-23 19:47:13 Adding type registration java.util.UUID -> org.hibernate.type.BasicTypeReference@37a42391
+""2025-10-23 19:47:13 Adding type registration pg-uuid -> org.hibernate.type.BasicTypeReference@37a42391
+""2025-10-23 19:47:13 Adding type registration uuid-binary -> org.hibernate.type.BasicTypeReference@304de454
+""2025-10-23 19:47:13 Adding type registration uuid-char -> org.hibernate.type.BasicTypeReference@29c72e0a
+""2025-10-23 19:47:13 Adding type registration class -> org.hibernate.type.BasicTypeReference@c46f056
+""2025-10-23 19:47:13 Adding type registration java.lang.Class -> org.hibernate.type.BasicTypeReference@c46f056
+""2025-10-23 19:47:13 Adding type registration currency -> org.hibernate.type.BasicTypeReference@1a68f2e4
+""2025-10-23 19:47:13 Adding type registration Currency -> org.hibernate.type.BasicTypeReference@1a68f2e4
+""2025-10-23 19:47:13 Adding type registration java.util.Currency -> org.hibernate.type.BasicTypeReference@1a68f2e4
+""2025-10-23 19:47:13 Adding type registration locale -> org.hibernate.type.BasicTypeReference@4558dab9
+""2025-10-23 19:47:13 Adding type registration java.util.Locale -> org.hibernate.type.BasicTypeReference@4558dab9
+""2025-10-23 19:47:13 Adding type registration serializable -> org.hibernate.type.BasicTypeReference@557f1b66
+""2025-10-23 19:47:13 Adding type registration java.io.Serializable -> org.hibernate.type.BasicTypeReference@557f1b66
+""2025-10-23 19:47:13 Adding type registration timezone -> org.hibernate.type.BasicTypeReference@6e0085df
+""2025-10-23 19:47:13 Adding type registration java.util.TimeZone -> org.hibernate.type.BasicTypeReference@6e0085df
+""2025-10-23 19:47:13 Adding type registration ZoneOffset -> org.hibernate.type.BasicTypeReference@33a2a529
+""2025-10-23 19:47:13 Adding type registration java.time.ZoneOffset -> org.hibernate.type.BasicTypeReference@33a2a529
+""2025-10-23 19:47:13 Adding type registration url -> org.hibernate.type.BasicTypeReference@30ac3cf6
+""2025-10-23 19:47:13 Adding type registration java.net.URL -> org.hibernate.type.BasicTypeReference@30ac3cf6
+""2025-10-23 19:47:13 Adding type registration vector -> org.hibernate.type.BasicTypeReference@1d25a5ae
+""2025-10-23 19:47:13 Adding type registration float_vector -> org.hibernate.type.BasicTypeReference@7761e5a8
+""2025-10-23 19:47:13 Adding type registration double_vector -> org.hibernate.type.BasicTypeReference@51cc9d80
+""2025-10-23 19:47:13 Adding type registration byte_vector -> org.hibernate.type.BasicTypeReference@5640c3
+""2025-10-23 19:47:13 Adding type registration row_version -> org.hibernate.type.BasicTypeReference@30ee9db2
+""2025-10-23 19:47:13 Adding type registration object -> org.hibernate.type.JavaObjectType@4c7ba028
+""2025-10-23 19:47:13 Adding type registration java.lang.Object -> org.hibernate.type.JavaObjectType@4c7ba028
+""2025-10-23 19:47:13 Adding type registration null -> org.hibernate.type.NullType@17859473
+""2025-10-23 19:47:13 Adding type registration imm_date -> org.hibernate.type.BasicTypeReference@5cec70cc
+""2025-10-23 19:47:13 Adding type registration imm_time -> org.hibernate.type.BasicTypeReference@48438bf7
+""2025-10-23 19:47:13 Adding type registration imm_timestamp -> org.hibernate.type.BasicTypeReference@74c8b792
+""2025-10-23 19:47:13 Adding type registration imm_calendar -> org.hibernate.type.BasicTypeReference@4fd58374
+""2025-10-23 19:47:13 Adding type registration imm_calendar_date -> org.hibernate.type.BasicTypeReference@7000e052
+""2025-10-23 19:47:13 Adding type registration imm_calendar_time -> org.hibernate.type.BasicTypeReference@2448c196
+""2025-10-23 19:47:13 Adding type registration imm_binary -> org.hibernate.type.BasicTypeReference@158d96aa
+""2025-10-23 19:47:13 Adding type registration imm_serializable -> org.hibernate.type.BasicTypeReference@7620694c
+""2025-10-23 19:47:13 HikariPool-1 - Starting...
+""2025-10-23 19:47:13 HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@68d59c60
+""2025-10-23 19:47:13 HikariPool-1 - Start completed.
+""2025-10-23 19:47:14 HHH10001005: Database info:
 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
 	Database driver: undefined/unknown
 	Database version: 8.0.42
@@ -360,632 +346,233 @@
 	Isolation level: undefined/unknown
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-""2025-10-18 19:30:47 addDescriptor(12, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@6c743859) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@23041373)
-""2025-10-18 19:30:47 addDescriptor(-9, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@1fcedce7) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@78bb179f)
-""2025-10-18 19:30:47 addDescriptor(-3, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@35405e21) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@36dc4c71)
-""2025-10-18 19:30:47 addDescriptor(4003, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@5f9c87a9) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@7f3b642a)
-""2025-10-18 19:30:47 addDescriptor(4001, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@48bd9cba) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@1cd6fe18)
-""2025-10-18 19:30:47 addDescriptor(4002, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@27cc93e4) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@3f2a903)
-""2025-10-18 19:30:47 addDescriptor(2004, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@278ead8b) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@c03a15c)
-""2025-10-18 19:30:47 addDescriptor(2005, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@4f93408b) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@593f52cb)
-""2025-10-18 19:30:47 addDescriptor(2011, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@b0f5e92) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@1a1717ee)
-""2025-10-18 19:30:47 addDescriptor(NCharTypeDescriptor) replaced previous registration(CharTypeDescriptor)
-""2025-10-18 19:30:47 addDescriptor(NVarcharTypeDescriptor) replaced previous registration(VarcharTypeDescriptor)
-""2025-10-18 19:30:47 addDescriptor(LongNVarcharTypeDescriptor) replaced previous registration(LongVarcharTypeDescriptor)
-""2025-10-18 19:30:47 addDescriptor(NClobTypeDescriptor(DEFAULT)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
-""2025-10-18 19:30:47 Adding type registration null -> org.hibernate.type.NullType@16f3b233
-""2025-10-18 19:30:47 Type registration key [null] overrode previous entry : `org.hibernate.type.NullType@1dfb6432`
-""2025-10-18 19:30:47 Adding type registration org.hibernate.type.DurationType -> basicType@1(java.time.Duration,3015)
-""2025-10-18 19:30:47 Adding type registration Duration -> basicType@1(java.time.Duration,3015)
-""2025-10-18 19:30:47 Adding type registration java.time.Duration -> basicType@1(java.time.Duration,3015)
-""2025-10-18 19:30:47 Adding type registration org.hibernate.type.OffsetDateTimeType -> basicType@2(java.time.OffsetDateTime,3003)
-""2025-10-18 19:30:47 Adding type registration OffsetDateTime -> basicType@2(java.time.OffsetDateTime,3003)
-""2025-10-18 19:30:47 Adding type registration java.time.OffsetDateTime -> basicType@2(java.time.OffsetDateTime,3003)
-""2025-10-18 19:30:47 Adding type registration org.hibernate.type.ZonedDateTimeType -> basicType@3(java.time.ZonedDateTime,3003)
-""2025-10-18 19:30:47 Adding type registration ZonedDateTime -> basicType@3(java.time.ZonedDateTime,3003)
-""2025-10-18 19:30:47 Adding type registration java.time.ZonedDateTime -> basicType@3(java.time.ZonedDateTime,3003)
-""2025-10-18 19:30:47 Adding type registration org.hibernate.type.OffsetTimeType -> basicType@4(java.time.OffsetTime,3007)
-""2025-10-18 19:30:47 Adding type registration OffsetTime -> basicType@4(java.time.OffsetTime,3007)
-""2025-10-18 19:30:47 Adding type registration java.time.OffsetTime -> basicType@4(java.time.OffsetTime,3007)
-""2025-10-18 19:30:47 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@667ba551] to MetadataBuildingContext [org.hibernate.boot.internal.MetadataBuildingContextRootImpl@69f08c2a]
-""2025-10-18 19:30:48 HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-""2025-10-18 19:30:48 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@667ba551] to SessionFactoryImplementor [org.hibernate.internal.SessionFactoryImpl@b467837]
-""2025-10-18 19:30:48 Handling #sessionFactoryCreated from [org.hibernate.internal.SessionFactoryImpl@b467837] for TypeConfiguration
-""2025-10-18 19:30:49 Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
-""2025-10-18 19:30:49 spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-""2025-10-18 19:30:50 Started Md05Session12BaiTongHopNamingLoggingApplication in 7.166 seconds (process running for 8.185)
-""2025-10-18 19:33:43 Initializing Spring DispatcherServlet 'dispatcherServlet'
-""2025-10-18 19:33:44 login thanh cong
-""2025-10-18 19:34:43 lay danh sach thanh cong
-""2025-10-18 19:34:43 Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
-	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
-	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
-
-""2025-10-18 19:36:26 them thanh cong
-""2025-10-18 19:36:33 lay dnah sach thanh cong
-""2025-10-18 19:36:33 lay danh sach that bai
-""2025-10-18 19:37:11 update thanh cong
-""2025-10-18 19:37:20 lay dnah sach thanh cong
-""2025-10-18 19:37:20 lay danh sach that bai
-""2025-10-18 19:37:39 delete thanh cong
-""2025-10-18 19:38:27 them thanh cong
-""2025-10-18 19:38:34 lay dnah sach thanh cong
-""2025-10-18 19:38:34 lay danh sach that bai
-""2025-10-18 19:43:09 Handling #sessionFactoryClosed from [org.hibernate.internal.SessionFactoryImpl@b467837] for TypeConfiguration
-""2025-10-18 19:43:09 Un-scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration$Scope@59c4ca7f] from SessionFactory [org.hibernate.internal.SessionFactoryImpl@b467837]
-""2025-10-18 19:43:09 HikariPool-1 - Shutdown initiated...
-""2025-10-18 19:43:09 HikariPool-1 - Shutdown completed.
-""2025-10-18 19:43:09 Starting Md05Session12BaiTongHopNamingLoggingApplication using Java 17.0.15 with PID 22904 (C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging\build\classes\java\main started by phamn in C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging)
-""2025-10-18 19:43:09 No active profile set, falling back to 1 default profile: "default"
-""2025-10-18 19:43:09 Starting service [Tomcat]
-""2025-10-18 19:43:09 Starting Servlet engine: [Apache Tomcat/10.1.46]
-""2025-10-18 19:43:09 Initializing Spring embedded WebApplicationContext
-""2025-10-18 19:43:09 HHH000204: Processing PersistenceUnitInfo [name: default]
-""2025-10-18 19:43:09 HHH000026: Second-level cache disabled
-""2025-10-18 19:43:09 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@3919ab9b
-""2025-10-18 19:43:09 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@3919ab9b
-""2025-10-18 19:43:09 Adding type registration java.lang.Boolean -> org.hibernate.type.BasicTypeReference@3919ab9b
-""2025-10-18 19:43:09 Adding type registration numeric_boolean -> org.hibernate.type.BasicTypeReference@20336f20
-""2025-10-18 19:43:09 Adding type registration org.hibernate.type.NumericBooleanConverter -> org.hibernate.type.BasicTypeReference@20336f20
-""2025-10-18 19:43:09 Adding type registration true_false -> org.hibernate.type.BasicTypeReference@d3cf718
-""2025-10-18 19:43:09 Adding type registration org.hibernate.type.TrueFalseConverter -> org.hibernate.type.BasicTypeReference@d3cf718
-""2025-10-18 19:43:09 Adding type registration yes_no -> org.hibernate.type.BasicTypeReference@40df022
-""2025-10-18 19:43:09 Adding type registration org.hibernate.type.YesNoConverter -> org.hibernate.type.BasicTypeReference@40df022
-""2025-10-18 19:43:09 Adding type registration byte -> org.hibernate.type.BasicTypeReference@70bcc64b
-""2025-10-18 19:43:09 Adding type registration byte -> org.hibernate.type.BasicTypeReference@70bcc64b
-""2025-10-18 19:43:09 Adding type registration java.lang.Byte -> org.hibernate.type.BasicTypeReference@70bcc64b
-""2025-10-18 19:43:09 Adding type registration binary -> org.hibernate.type.BasicTypeReference@4b4dfd13
-""2025-10-18 19:43:09 Adding type registration byte[] -> org.hibernate.type.BasicTypeReference@4b4dfd13
-""2025-10-18 19:43:09 Adding type registration [B -> org.hibernate.type.BasicTypeReference@4b4dfd13
-""2025-10-18 19:43:09 Adding type registration binary_wrapper -> org.hibernate.type.BasicTypeReference@5c5c363e
-""2025-10-18 19:43:09 Adding type registration wrapper-binary -> org.hibernate.type.BasicTypeReference@5c5c363e
-""2025-10-18 19:43:09 Adding type registration image -> org.hibernate.type.BasicTypeReference@78ddedc3
-""2025-10-18 19:43:09 Adding type registration blob -> org.hibernate.type.BasicTypeReference@437f0462
-""2025-10-18 19:43:09 Adding type registration java.sql.Blob -> org.hibernate.type.BasicTypeReference@437f0462
-""2025-10-18 19:43:09 Adding type registration materialized_blob -> org.hibernate.type.BasicTypeReference@28ad9219
-""2025-10-18 19:43:09 Adding type registration materialized_blob_wrapper -> org.hibernate.type.BasicTypeReference@157dacf4
-""2025-10-18 19:43:09 Adding type registration short -> org.hibernate.type.BasicTypeReference@2d9f86d
-""2025-10-18 19:43:09 Adding type registration short -> org.hibernate.type.BasicTypeReference@2d9f86d
-""2025-10-18 19:43:09 Adding type registration java.lang.Short -> org.hibernate.type.BasicTypeReference@2d9f86d
-""2025-10-18 19:43:09 Adding type registration integer -> org.hibernate.type.BasicTypeReference@393ea040
-""2025-10-18 19:43:09 Adding type registration int -> org.hibernate.type.BasicTypeReference@393ea040
-""2025-10-18 19:43:09 Adding type registration java.lang.Integer -> org.hibernate.type.BasicTypeReference@393ea040
-""2025-10-18 19:43:09 Adding type registration long -> org.hibernate.type.BasicTypeReference@7dc7c024
-""2025-10-18 19:43:09 Adding type registration long -> org.hibernate.type.BasicTypeReference@7dc7c024
-""2025-10-18 19:43:09 Adding type registration java.lang.Long -> org.hibernate.type.BasicTypeReference@7dc7c024
-""2025-10-18 19:43:09 Adding type registration float -> org.hibernate.type.BasicTypeReference@5a5c964
-""2025-10-18 19:43:09 Adding type registration float -> org.hibernate.type.BasicTypeReference@5a5c964
-""2025-10-18 19:43:09 Adding type registration java.lang.Float -> org.hibernate.type.BasicTypeReference@5a5c964
-""2025-10-18 19:43:09 Adding type registration double -> org.hibernate.type.BasicTypeReference@48f2532d
-""2025-10-18 19:43:09 Adding type registration double -> org.hibernate.type.BasicTypeReference@48f2532d
-""2025-10-18 19:43:09 Adding type registration java.lang.Double -> org.hibernate.type.BasicTypeReference@48f2532d
-""2025-10-18 19:43:09 Adding type registration big_integer -> org.hibernate.type.BasicTypeReference@402d6d3
-""2025-10-18 19:43:09 Adding type registration java.math.BigInteger -> org.hibernate.type.BasicTypeReference@402d6d3
-""2025-10-18 19:43:09 Adding type registration big_decimal -> org.hibernate.type.BasicTypeReference@4707f097
-""2025-10-18 19:43:09 Adding type registration java.math.BigDecimal -> org.hibernate.type.BasicTypeReference@4707f097
-""2025-10-18 19:43:09 Adding type registration character -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:43:09 Adding type registration char -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:43:09 Adding type registration java.lang.Character -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:43:09 Adding type registration character_nchar -> org.hibernate.type.BasicTypeReference@3673b264
-""2025-10-18 19:43:09 Adding type registration string -> org.hibernate.type.BasicTypeReference@24d54e37
-""2025-10-18 19:43:09 Adding type registration java.lang.String -> org.hibernate.type.BasicTypeReference@24d54e37
-""2025-10-18 19:43:09 Adding type registration nstring -> org.hibernate.type.BasicTypeReference@5cae8172
-""2025-10-18 19:43:09 Adding type registration characters -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:43:09 Adding type registration char[] -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:43:09 Adding type registration [C -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:43:09 Adding type registration wrapper-characters -> org.hibernate.type.BasicTypeReference@ca3fe29
-""2025-10-18 19:43:09 Adding type registration text -> org.hibernate.type.BasicTypeReference@289ad7c
-""2025-10-18 19:43:09 Adding type registration ntext -> org.hibernate.type.BasicTypeReference@2a84094e
-""2025-10-18 19:43:09 Adding type registration clob -> org.hibernate.type.BasicTypeReference@494eadb4
-""2025-10-18 19:43:09 Adding type registration java.sql.Clob -> org.hibernate.type.BasicTypeReference@494eadb4
-""2025-10-18 19:43:09 Adding type registration nclob -> org.hibernate.type.BasicTypeReference@5a0f5002
-""2025-10-18 19:43:09 Adding type registration java.sql.NClob -> org.hibernate.type.BasicTypeReference@5a0f5002
-""2025-10-18 19:43:09 Adding type registration materialized_clob -> org.hibernate.type.BasicTypeReference@1522e472
-""2025-10-18 19:43:09 Adding type registration materialized_clob_char_array -> org.hibernate.type.BasicTypeReference@1fe651e1
-""2025-10-18 19:43:09 Adding type registration materialized_clob_character_array -> org.hibernate.type.BasicTypeReference@23797ca4
-""2025-10-18 19:43:09 Adding type registration materialized_nclob -> org.hibernate.type.BasicTypeReference@356a789
-""2025-10-18 19:43:09 Adding type registration materialized_nclob_character_array -> org.hibernate.type.BasicTypeReference@155d2e5
-""2025-10-18 19:43:09 Adding type registration materialized_nclob_char_array -> org.hibernate.type.BasicTypeReference@2c11e277
-""2025-10-18 19:43:09 Adding type registration Duration -> org.hibernate.type.BasicTypeReference@44e5270d
-""2025-10-18 19:43:09 Adding type registration java.time.Duration -> org.hibernate.type.BasicTypeReference@44e5270d
-""2025-10-18 19:43:09 Adding type registration LocalDateTime -> org.hibernate.type.BasicTypeReference@7239aaf7
-""2025-10-18 19:43:09 Adding type registration java.time.LocalDateTime -> org.hibernate.type.BasicTypeReference@7239aaf7
-""2025-10-18 19:43:09 Adding type registration LocalDate -> org.hibernate.type.BasicTypeReference@5d548caf
-""2025-10-18 19:43:09 Adding type registration java.time.LocalDate -> org.hibernate.type.BasicTypeReference@5d548caf
-""2025-10-18 19:43:09 Adding type registration LocalTime -> org.hibernate.type.BasicTypeReference@7ef5df28
-""2025-10-18 19:43:09 Adding type registration java.time.LocalTime -> org.hibernate.type.BasicTypeReference@7ef5df28
-""2025-10-18 19:43:09 Adding type registration OffsetDateTime -> org.hibernate.type.BasicTypeReference@134552b4
-""2025-10-18 19:43:09 Adding type registration java.time.OffsetDateTime -> org.hibernate.type.BasicTypeReference@134552b4
-""2025-10-18 19:43:09 Adding type registration OffsetDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@2c143c39
-""2025-10-18 19:43:09 Adding type registration OffsetDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@55dcece0
-""2025-10-18 19:43:09 Adding type registration OffsetTime -> org.hibernate.type.BasicTypeReference@58075ec
-""2025-10-18 19:43:09 Adding type registration java.time.OffsetTime -> org.hibernate.type.BasicTypeReference@58075ec
-""2025-10-18 19:43:09 Adding type registration OffsetTimeUtc -> org.hibernate.type.BasicTypeReference@3ce9571a
-""2025-10-18 19:43:09 Adding type registration OffsetTimeWithTimezone -> org.hibernate.type.BasicTypeReference@3111414a
-""2025-10-18 19:43:09 Adding type registration OffsetTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@3180064
-""2025-10-18 19:43:09 Adding type registration ZonedDateTime -> org.hibernate.type.BasicTypeReference@5313afe
-""2025-10-18 19:43:09 Adding type registration java.time.ZonedDateTime -> org.hibernate.type.BasicTypeReference@5313afe
-""2025-10-18 19:43:09 Adding type registration ZonedDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@7396ecc5
-""2025-10-18 19:43:09 Adding type registration ZonedDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@48b6f8ec
-""2025-10-18 19:43:09 Adding type registration date -> org.hibernate.type.BasicTypeReference@b6edabe
-""2025-10-18 19:43:09 Adding type registration java.sql.Date -> org.hibernate.type.BasicTypeReference@b6edabe
-""2025-10-18 19:43:09 Adding type registration time -> org.hibernate.type.BasicTypeReference@704f7e7
-""2025-10-18 19:43:09 Adding type registration java.sql.Time -> org.hibernate.type.BasicTypeReference@704f7e7
-""2025-10-18 19:43:09 Adding type registration timestamp -> org.hibernate.type.BasicTypeReference@43b0d306
-""2025-10-18 19:43:09 Adding type registration java.sql.Timestamp -> org.hibernate.type.BasicTypeReference@43b0d306
-""2025-10-18 19:43:09 Adding type registration java.util.Date -> org.hibernate.type.BasicTypeReference@43b0d306
-""2025-10-18 19:43:09 Adding type registration calendar -> org.hibernate.type.BasicTypeReference@3cbe2204
-""2025-10-18 19:43:09 Adding type registration java.util.Calendar -> org.hibernate.type.BasicTypeReference@3cbe2204
-""2025-10-18 19:43:09 Adding type registration java.util.GregorianCalendar -> org.hibernate.type.BasicTypeReference@3cbe2204
-""2025-10-18 19:43:09 Adding type registration calendar_date -> org.hibernate.type.BasicTypeReference@4178a407
-""2025-10-18 19:43:09 Adding type registration calendar_time -> org.hibernate.type.BasicTypeReference@6163c800
-""2025-10-18 19:43:09 Adding type registration instant -> org.hibernate.type.BasicTypeReference@240e0fc9
-""2025-10-18 19:43:09 Adding type registration java.time.Instant -> org.hibernate.type.BasicTypeReference@240e0fc9
-""2025-10-18 19:43:09 Adding type registration uuid -> org.hibernate.type.BasicTypeReference@69eda74e
-""2025-10-18 19:43:09 Adding type registration java.util.UUID -> org.hibernate.type.BasicTypeReference@69eda74e
-""2025-10-18 19:43:09 Adding type registration pg-uuid -> org.hibernate.type.BasicTypeReference@69eda74e
-""2025-10-18 19:43:09 Adding type registration uuid-binary -> org.hibernate.type.BasicTypeReference@6db16ee8
-""2025-10-18 19:43:09 Adding type registration uuid-char -> org.hibernate.type.BasicTypeReference@12ed8896
-""2025-10-18 19:43:09 Adding type registration class -> org.hibernate.type.BasicTypeReference@46c9bd45
-""2025-10-18 19:43:09 Adding type registration java.lang.Class -> org.hibernate.type.BasicTypeReference@46c9bd45
-""2025-10-18 19:43:09 Adding type registration currency -> org.hibernate.type.BasicTypeReference@421ab505
-""2025-10-18 19:43:09 Adding type registration Currency -> org.hibernate.type.BasicTypeReference@421ab505
-""2025-10-18 19:43:09 Adding type registration java.util.Currency -> org.hibernate.type.BasicTypeReference@421ab505
-""2025-10-18 19:43:09 Adding type registration locale -> org.hibernate.type.BasicTypeReference@243a5580
-""2025-10-18 19:43:09 Adding type registration java.util.Locale -> org.hibernate.type.BasicTypeReference@243a5580
-""2025-10-18 19:43:09 Adding type registration serializable -> org.hibernate.type.BasicTypeReference@5aedd0a9
-""2025-10-18 19:43:09 Adding type registration java.io.Serializable -> org.hibernate.type.BasicTypeReference@5aedd0a9
-""2025-10-18 19:43:09 Adding type registration timezone -> org.hibernate.type.BasicTypeReference@51c57d24
-""2025-10-18 19:43:09 Adding type registration java.util.TimeZone -> org.hibernate.type.BasicTypeReference@51c57d24
-""2025-10-18 19:43:09 Adding type registration ZoneOffset -> org.hibernate.type.BasicTypeReference@46e04884
-""2025-10-18 19:43:09 Adding type registration java.time.ZoneOffset -> org.hibernate.type.BasicTypeReference@46e04884
-""2025-10-18 19:43:09 Adding type registration url -> org.hibernate.type.BasicTypeReference@3000838d
-""2025-10-18 19:43:09 Adding type registration java.net.URL -> org.hibernate.type.BasicTypeReference@3000838d
-""2025-10-18 19:43:09 Adding type registration vector -> org.hibernate.type.BasicTypeReference@4dc75bc
-""2025-10-18 19:43:09 Adding type registration float_vector -> org.hibernate.type.BasicTypeReference@7e0a145e
-""2025-10-18 19:43:09 Adding type registration double_vector -> org.hibernate.type.BasicTypeReference@3aead773
-""2025-10-18 19:43:09 Adding type registration byte_vector -> org.hibernate.type.BasicTypeReference@ec22748
-""2025-10-18 19:43:09 Adding type registration row_version -> org.hibernate.type.BasicTypeReference@69d4c2b9
-""2025-10-18 19:43:09 Adding type registration object -> org.hibernate.type.JavaObjectType@17818cb9
-""2025-10-18 19:43:09 Adding type registration java.lang.Object -> org.hibernate.type.JavaObjectType@17818cb9
-""2025-10-18 19:43:09 Adding type registration null -> org.hibernate.type.NullType@1dfb6432
-""2025-10-18 19:43:09 Adding type registration imm_date -> org.hibernate.type.BasicTypeReference@3a4d9a91
-""2025-10-18 19:43:09 Adding type registration imm_time -> org.hibernate.type.BasicTypeReference@6bb9f4df
-""2025-10-18 19:43:09 Adding type registration imm_timestamp -> org.hibernate.type.BasicTypeReference@597eb959
-""2025-10-18 19:43:09 Adding type registration imm_calendar -> org.hibernate.type.BasicTypeReference@21de30f1
-""2025-10-18 19:43:09 Adding type registration imm_calendar_date -> org.hibernate.type.BasicTypeReference@7791bf49
-""2025-10-18 19:43:09 Adding type registration imm_calendar_time -> org.hibernate.type.BasicTypeReference@532ab268
-""2025-10-18 19:43:09 Adding type registration imm_binary -> org.hibernate.type.BasicTypeReference@7f327d25
-""2025-10-18 19:43:09 Adding type registration imm_serializable -> org.hibernate.type.BasicTypeReference@2fbb838a
-""2025-10-18 19:43:09 HikariPool-2 - Starting...
-""2025-10-18 19:43:10 HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@66a90e2c
-""2025-10-18 19:43:10 HikariPool-2 - Start completed.
-""2025-10-18 19:43:10 HHH10001005: Database info:
-	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+""2025-10-23 19:47:14 addDescriptor(12, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@2d8682af) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@1f257713)
+""2025-10-23 19:47:14 addDescriptor(-9, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@5d9a3aa1) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@6124c184)
+""2025-10-23 19:47:14 addDescriptor(-3, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@782eb4f5) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@4c07c90c)
+""2025-10-23 19:47:14 addDescriptor(4003, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@40c4ad1f) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@72b6c62)
+""2025-10-23 19:47:14 addDescriptor(4001, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@aafe96e) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@78121e9e)
+""2025-10-23 19:47:14 addDescriptor(4002, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@1ddbe8d6) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@414fdf73)
+""2025-10-23 19:47:14 addDescriptor(2004, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@345ebaad) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@5c50b456)
+""2025-10-23 19:47:14 addDescriptor(2005, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@1e0f6a52) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@21049aa7)
+""2025-10-23 19:47:14 addDescriptor(2011, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@604ed7f8) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@39e52da3)
+""2025-10-23 19:47:14 addDescriptor(NCharTypeDescriptor) replaced previous registration(CharTypeDescriptor)
+""2025-10-23 19:47:14 addDescriptor(NVarcharTypeDescriptor) replaced previous registration(VarcharTypeDescriptor)
+""2025-10-23 19:47:14 addDescriptor(LongNVarcharTypeDescriptor) replaced previous registration(LongVarcharTypeDescriptor)
+""2025-10-23 19:47:14 addDescriptor(NClobTypeDescriptor(DEFAULT)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
+""2025-10-23 19:47:14 Adding type registration null -> org.hibernate.type.NullType@4f9958a8
+""2025-10-23 19:47:14 Type registration key [null] overrode previous entry : `org.hibernate.type.NullType@17859473`
+""2025-10-23 19:47:14 Adding type registration org.hibernate.type.DurationType -> basicType@1(java.time.Duration,3015)
+""2025-10-23 19:47:14 Adding type registration Duration -> basicType@1(java.time.Duration,3015)
+""2025-10-23 19:47:14 Adding type registration java.time.Duration -> basicType@1(java.time.Duration,3015)
+""2025-10-23 19:47:14 Adding type registration org.hibernate.type.OffsetDateTimeType -> basicType@2(java.time.OffsetDateTime,3003)
+""2025-10-23 19:47:14 Adding type registration OffsetDateTime -> basicType@2(java.time.OffsetDateTime,3003)
+""2025-10-23 19:47:14 Adding type registration java.time.OffsetDateTime -> basicType@2(java.time.OffsetDateTime,3003)
+""2025-10-23 19:47:14 Adding type registration org.hibernate.type.ZonedDateTimeType -> basicType@3(java.time.ZonedDateTime,3003)
+""2025-10-23 19:47:14 Adding type registration ZonedDateTime -> basicType@3(java.time.ZonedDateTime,3003)
+""2025-10-23 19:47:14 Adding type registration java.time.ZonedDateTime -> basicType@3(java.time.ZonedDateTime,3003)
+""2025-10-23 19:47:14 Adding type registration org.hibernate.type.OffsetTimeType -> basicType@4(java.time.OffsetTime,3007)
+""2025-10-23 19:47:14 Adding type registration OffsetTime -> basicType@4(java.time.OffsetTime,3007)
+""2025-10-23 19:47:14 Adding type registration java.time.OffsetTime -> basicType@4(java.time.OffsetTime,3007)
+""2025-10-23 19:47:14 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@43f29350] to MetadataBuildingContext [org.hibernate.boot.internal.MetadataBuildingContextRootImpl@2e7b3d94]
+""2025-10-23 19:47:15 HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+""2025-10-23 19:47:15 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@43f29350] to SessionFactoryImplementor [org.hibernate.internal.SessionFactoryImpl@5dbdd7a6]
+""2025-10-23 19:47:15 Handling #sessionFactoryCreated from [org.hibernate.internal.SessionFactoryImpl@5dbdd7a6] for TypeConfiguration
+""2025-10-23 19:47:15 Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+""2025-10-23 19:47:16 spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+""2025-10-23 19:47:17 Started Md05Session12BaiTongHopNamingLoggingApplication in 7.682 seconds (process running for 9.126)
+""2025-10-23 20:51:45 Starting Md05Session12BaiTongHopNamingLoggingApplication using Java 17.0.15 with PID 21008 (C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging\build\classes\java\main started by phamn in C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging)
+""2025-10-23 20:51:45 No active profile set, falling back to 1 default profile: "default"
+""2025-10-23 20:51:46 Starting service [Tomcat]
+""2025-10-23 20:51:46 Starting Servlet engine: [Apache Tomcat/10.1.46]
+""2025-10-23 20:51:46 Initializing Spring embedded WebApplicationContext
+""2025-10-23 20:51:46 HHH000204: Processing PersistenceUnitInfo [name: default]
+""2025-10-23 20:51:47 HHH000412: Hibernate ORM core version 6.6.29.Final
+""2025-10-23 20:51:47 HHH000026: Second-level cache disabled
+""2025-10-23 20:51:47 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@75d9c9ac
+""2025-10-23 20:51:47 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@75d9c9ac
+""2025-10-23 20:51:47 Adding type registration java.lang.Boolean -> org.hibernate.type.BasicTypeReference@75d9c9ac
+""2025-10-23 20:51:47 Adding type registration numeric_boolean -> org.hibernate.type.BasicTypeReference@79105e99
+""2025-10-23 20:51:47 Adding type registration org.hibernate.type.NumericBooleanConverter -> org.hibernate.type.BasicTypeReference@79105e99
+""2025-10-23 20:51:47 Adding type registration true_false -> org.hibernate.type.BasicTypeReference@312edfe8
+""2025-10-23 20:51:47 Adding type registration org.hibernate.type.TrueFalseConverter -> org.hibernate.type.BasicTypeReference@312edfe8
+""2025-10-23 20:51:47 Adding type registration yes_no -> org.hibernate.type.BasicTypeReference@2de53fd0
+""2025-10-23 20:51:47 Adding type registration org.hibernate.type.YesNoConverter -> org.hibernate.type.BasicTypeReference@2de53fd0
+""2025-10-23 20:51:47 Adding type registration byte -> org.hibernate.type.BasicTypeReference@164a0769
+""2025-10-23 20:51:47 Adding type registration byte -> org.hibernate.type.BasicTypeReference@164a0769
+""2025-10-23 20:51:47 Adding type registration java.lang.Byte -> org.hibernate.type.BasicTypeReference@164a0769
+""2025-10-23 20:51:47 Adding type registration binary -> org.hibernate.type.BasicTypeReference@6d5577af
+""2025-10-23 20:51:47 Adding type registration byte[] -> org.hibernate.type.BasicTypeReference@6d5577af
+""2025-10-23 20:51:47 Adding type registration [B -> org.hibernate.type.BasicTypeReference@6d5577af
+""2025-10-23 20:51:47 Adding type registration binary_wrapper -> org.hibernate.type.BasicTypeReference@686bbeb8
+""2025-10-23 20:51:47 Adding type registration wrapper-binary -> org.hibernate.type.BasicTypeReference@686bbeb8
+""2025-10-23 20:51:47 Adding type registration image -> org.hibernate.type.BasicTypeReference@2ec55415
+""2025-10-23 20:51:47 Adding type registration blob -> org.hibernate.type.BasicTypeReference@1d96850b
+""2025-10-23 20:51:47 Adding type registration java.sql.Blob -> org.hibernate.type.BasicTypeReference@1d96850b
+""2025-10-23 20:51:47 Adding type registration materialized_blob -> org.hibernate.type.BasicTypeReference@572addc1
+""2025-10-23 20:51:47 Adding type registration materialized_blob_wrapper -> org.hibernate.type.BasicTypeReference@628127e2
+""2025-10-23 20:51:47 Adding type registration short -> org.hibernate.type.BasicTypeReference@66e0a25b
+""2025-10-23 20:51:47 Adding type registration short -> org.hibernate.type.BasicTypeReference@66e0a25b
+""2025-10-23 20:51:47 Adding type registration java.lang.Short -> org.hibernate.type.BasicTypeReference@66e0a25b
+""2025-10-23 20:51:47 Adding type registration integer -> org.hibernate.type.BasicTypeReference@4ff7dd51
+""2025-10-23 20:51:47 Adding type registration int -> org.hibernate.type.BasicTypeReference@4ff7dd51
+""2025-10-23 20:51:47 Adding type registration java.lang.Integer -> org.hibernate.type.BasicTypeReference@4ff7dd51
+""2025-10-23 20:51:47 Adding type registration long -> org.hibernate.type.BasicTypeReference@4eb2c5bb
+""2025-10-23 20:51:47 Adding type registration long -> org.hibernate.type.BasicTypeReference@4eb2c5bb
+""2025-10-23 20:51:47 Adding type registration java.lang.Long -> org.hibernate.type.BasicTypeReference@4eb2c5bb
+""2025-10-23 20:51:47 Adding type registration float -> org.hibernate.type.BasicTypeReference@25e755b8
+""2025-10-23 20:51:47 Adding type registration float -> org.hibernate.type.BasicTypeReference@25e755b8
+""2025-10-23 20:51:47 Adding type registration java.lang.Float -> org.hibernate.type.BasicTypeReference@25e755b8
+""2025-10-23 20:51:47 Adding type registration double -> org.hibernate.type.BasicTypeReference@46f6d925
+""2025-10-23 20:51:47 Adding type registration double -> org.hibernate.type.BasicTypeReference@46f6d925
+""2025-10-23 20:51:47 Adding type registration java.lang.Double -> org.hibernate.type.BasicTypeReference@46f6d925
+""2025-10-23 20:51:47 Adding type registration big_integer -> org.hibernate.type.BasicTypeReference@371a89ff
+""2025-10-23 20:51:47 Adding type registration java.math.BigInteger -> org.hibernate.type.BasicTypeReference@371a89ff
+""2025-10-23 20:51:47 Adding type registration big_decimal -> org.hibernate.type.BasicTypeReference@6fdd0dba
+""2025-10-23 20:51:47 Adding type registration java.math.BigDecimal -> org.hibernate.type.BasicTypeReference@6fdd0dba
+""2025-10-23 20:51:47 Adding type registration character -> org.hibernate.type.BasicTypeReference@7088df6c
+""2025-10-23 20:51:47 Adding type registration char -> org.hibernate.type.BasicTypeReference@7088df6c
+""2025-10-23 20:51:47 Adding type registration java.lang.Character -> org.hibernate.type.BasicTypeReference@7088df6c
+""2025-10-23 20:51:47 Adding type registration character_nchar -> org.hibernate.type.BasicTypeReference@c71fa9
+""2025-10-23 20:51:47 Adding type registration string -> org.hibernate.type.BasicTypeReference@63713b3f
+""2025-10-23 20:51:47 Adding type registration java.lang.String -> org.hibernate.type.BasicTypeReference@63713b3f
+""2025-10-23 20:51:47 Adding type registration nstring -> org.hibernate.type.BasicTypeReference@64464a36
+""2025-10-23 20:51:47 Adding type registration characters -> org.hibernate.type.BasicTypeReference@52038a6d
+""2025-10-23 20:51:47 Adding type registration char[] -> org.hibernate.type.BasicTypeReference@52038a6d
+""2025-10-23 20:51:47 Adding type registration [C -> org.hibernate.type.BasicTypeReference@52038a6d
+""2025-10-23 20:51:47 Adding type registration wrapper-characters -> org.hibernate.type.BasicTypeReference@6a01edd3
+""2025-10-23 20:51:47 Adding type registration text -> org.hibernate.type.BasicTypeReference@c38b6f
+""2025-10-23 20:51:47 Adding type registration ntext -> org.hibernate.type.BasicTypeReference@568266bb
+""2025-10-23 20:51:47 Adding type registration clob -> org.hibernate.type.BasicTypeReference@189cdee4
+""2025-10-23 20:51:47 Adding type registration java.sql.Clob -> org.hibernate.type.BasicTypeReference@189cdee4
+""2025-10-23 20:51:47 Adding type registration nclob -> org.hibernate.type.BasicTypeReference@7d96c751
+""2025-10-23 20:51:47 Adding type registration java.sql.NClob -> org.hibernate.type.BasicTypeReference@7d96c751
+""2025-10-23 20:51:47 Adding type registration materialized_clob -> org.hibernate.type.BasicTypeReference@6112a37f
+""2025-10-23 20:51:47 Adding type registration materialized_clob_char_array -> org.hibernate.type.BasicTypeReference@24e0a658
+""2025-10-23 20:51:47 Adding type registration materialized_clob_character_array -> org.hibernate.type.BasicTypeReference@5a7537de
+""2025-10-23 20:51:47 Adding type registration materialized_nclob -> org.hibernate.type.BasicTypeReference@1112cf8e
+""2025-10-23 20:51:47 Adding type registration materialized_nclob_character_array -> org.hibernate.type.BasicTypeReference@65ef9f88
+""2025-10-23 20:51:47 Adding type registration materialized_nclob_char_array -> org.hibernate.type.BasicTypeReference@441c370b
+""2025-10-23 20:51:47 Adding type registration Duration -> org.hibernate.type.BasicTypeReference@37a42391
+""2025-10-23 20:51:47 Adding type registration java.time.Duration -> org.hibernate.type.BasicTypeReference@37a42391
+""2025-10-23 20:51:47 Adding type registration LocalDateTime -> org.hibernate.type.BasicTypeReference@304de454
+""2025-10-23 20:51:47 Adding type registration java.time.LocalDateTime -> org.hibernate.type.BasicTypeReference@304de454
+""2025-10-23 20:51:47 Adding type registration LocalDate -> org.hibernate.type.BasicTypeReference@29c72e0a
+""2025-10-23 20:51:47 Adding type registration java.time.LocalDate -> org.hibernate.type.BasicTypeReference@29c72e0a
+""2025-10-23 20:51:47 Adding type registration LocalTime -> org.hibernate.type.BasicTypeReference@c46f056
+""2025-10-23 20:51:47 Adding type registration java.time.LocalTime -> org.hibernate.type.BasicTypeReference@c46f056
+""2025-10-23 20:51:47 Adding type registration OffsetDateTime -> org.hibernate.type.BasicTypeReference@1a68f2e4
+""2025-10-23 20:51:47 Adding type registration java.time.OffsetDateTime -> org.hibernate.type.BasicTypeReference@1a68f2e4
+""2025-10-23 20:51:47 Adding type registration OffsetDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@4558dab9
+""2025-10-23 20:51:47 Adding type registration OffsetDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@557f1b66
+""2025-10-23 20:51:47 Adding type registration OffsetTime -> org.hibernate.type.BasicTypeReference@6e0085df
+""2025-10-23 20:51:47 Adding type registration java.time.OffsetTime -> org.hibernate.type.BasicTypeReference@6e0085df
+""2025-10-23 20:51:47 Adding type registration OffsetTimeUtc -> org.hibernate.type.BasicTypeReference@33a2a529
+""2025-10-23 20:51:47 Adding type registration OffsetTimeWithTimezone -> org.hibernate.type.BasicTypeReference@30ac3cf6
+""2025-10-23 20:51:47 Adding type registration OffsetTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@1d25a5ae
+""2025-10-23 20:51:47 Adding type registration ZonedDateTime -> org.hibernate.type.BasicTypeReference@7761e5a8
+""2025-10-23 20:51:47 Adding type registration java.time.ZonedDateTime -> org.hibernate.type.BasicTypeReference@7761e5a8
+""2025-10-23 20:51:47 Adding type registration ZonedDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@51cc9d80
+""2025-10-23 20:51:47 Adding type registration ZonedDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@5640c3
+""2025-10-23 20:51:47 Adding type registration date -> org.hibernate.type.BasicTypeReference@30ee9db2
+""2025-10-23 20:51:47 Adding type registration java.sql.Date -> org.hibernate.type.BasicTypeReference@30ee9db2
+""2025-10-23 20:51:47 Adding type registration time -> org.hibernate.type.BasicTypeReference@485a62a2
+""2025-10-23 20:51:47 Adding type registration java.sql.Time -> org.hibernate.type.BasicTypeReference@485a62a2
+""2025-10-23 20:51:47 Adding type registration timestamp -> org.hibernate.type.BasicTypeReference@7dcfd6b4
+""2025-10-23 20:51:47 Adding type registration java.sql.Timestamp -> org.hibernate.type.BasicTypeReference@7dcfd6b4
+""2025-10-23 20:51:47 Adding type registration java.util.Date -> org.hibernate.type.BasicTypeReference@7dcfd6b4
+""2025-10-23 20:51:47 Adding type registration calendar -> org.hibernate.type.BasicTypeReference@4f2dc196
+""2025-10-23 20:51:47 Adding type registration java.util.Calendar -> org.hibernate.type.BasicTypeReference@4f2dc196
+""2025-10-23 20:51:47 Adding type registration java.util.GregorianCalendar -> org.hibernate.type.BasicTypeReference@4f2dc196
+""2025-10-23 20:51:47 Adding type registration calendar_date -> org.hibernate.type.BasicTypeReference@beac6cc
+""2025-10-23 20:51:47 Adding type registration calendar_time -> org.hibernate.type.BasicTypeReference@103eea61
+""2025-10-23 20:51:47 Adding type registration instant -> org.hibernate.type.BasicTypeReference@13c7e4a4
+""2025-10-23 20:51:47 Adding type registration java.time.Instant -> org.hibernate.type.BasicTypeReference@13c7e4a4
+""2025-10-23 20:51:47 Adding type registration uuid -> org.hibernate.type.BasicTypeReference@32c7a63b
+""2025-10-23 20:51:47 Adding type registration java.util.UUID -> org.hibernate.type.BasicTypeReference@32c7a63b
+""2025-10-23 20:51:47 Adding type registration pg-uuid -> org.hibernate.type.BasicTypeReference@32c7a63b
+""2025-10-23 20:51:47 Adding type registration uuid-binary -> org.hibernate.type.BasicTypeReference@6fc6ca09
+""2025-10-23 20:51:47 Adding type registration uuid-char -> org.hibernate.type.BasicTypeReference@84c4872
+""2025-10-23 20:51:47 Adding type registration class -> org.hibernate.type.BasicTypeReference@24027f1b
+""2025-10-23 20:51:47 Adding type registration java.lang.Class -> org.hibernate.type.BasicTypeReference@24027f1b
+""2025-10-23 20:51:47 Adding type registration currency -> org.hibernate.type.BasicTypeReference@2b7bf3de
+""2025-10-23 20:51:47 Adding type registration Currency -> org.hibernate.type.BasicTypeReference@2b7bf3de
+""2025-10-23 20:51:47 Adding type registration java.util.Currency -> org.hibernate.type.BasicTypeReference@2b7bf3de
+""2025-10-23 20:51:47 Adding type registration locale -> org.hibernate.type.BasicTypeReference@72b4f23a
+""2025-10-23 20:51:47 Adding type registration java.util.Locale -> org.hibernate.type.BasicTypeReference@72b4f23a
+""2025-10-23 20:51:47 Adding type registration serializable -> org.hibernate.type.BasicTypeReference@18513bc6
+""2025-10-23 20:51:47 Adding type registration java.io.Serializable -> org.hibernate.type.BasicTypeReference@18513bc6
+""2025-10-23 20:51:47 Adding type registration timezone -> org.hibernate.type.BasicTypeReference@2f9c6570
+""2025-10-23 20:51:47 Adding type registration java.util.TimeZone -> org.hibernate.type.BasicTypeReference@2f9c6570
+""2025-10-23 20:51:47 Adding type registration ZoneOffset -> org.hibernate.type.BasicTypeReference@5b0d865e
+""2025-10-23 20:51:47 Adding type registration java.time.ZoneOffset -> org.hibernate.type.BasicTypeReference@5b0d865e
+""2025-10-23 20:51:47 Adding type registration url -> org.hibernate.type.BasicTypeReference@e7d8a27
+""2025-10-23 20:51:47 Adding type registration java.net.URL -> org.hibernate.type.BasicTypeReference@e7d8a27
+""2025-10-23 20:51:47 Adding type registration vector -> org.hibernate.type.BasicTypeReference@1f630f25
+""2025-10-23 20:51:47 Adding type registration float_vector -> org.hibernate.type.BasicTypeReference@53184e5c
+""2025-10-23 20:51:47 Adding type registration double_vector -> org.hibernate.type.BasicTypeReference@64100d17
+""2025-10-23 20:51:47 Adding type registration byte_vector -> org.hibernate.type.BasicTypeReference@6de9f00
+""2025-10-23 20:51:47 Adding type registration row_version -> org.hibernate.type.BasicTypeReference@143b2d9
+""2025-10-23 20:51:47 Adding type registration object -> org.hibernate.type.JavaObjectType@63732067
+""2025-10-23 20:51:47 Adding type registration java.lang.Object -> org.hibernate.type.JavaObjectType@63732067
+""2025-10-23 20:51:47 Adding type registration null -> org.hibernate.type.NullType@3cd89e48
+""2025-10-23 20:51:47 Adding type registration imm_date -> org.hibernate.type.BasicTypeReference@287012cf
+""2025-10-23 20:51:47 Adding type registration imm_time -> org.hibernate.type.BasicTypeReference@56357bce
+""2025-10-23 20:51:47 Adding type registration imm_timestamp -> org.hibernate.type.BasicTypeReference@44136a89
+""2025-10-23 20:51:47 Adding type registration imm_calendar -> org.hibernate.type.BasicTypeReference@3cc1969d
+""2025-10-23 20:51:47 Adding type registration imm_calendar_date -> org.hibernate.type.BasicTypeReference@140f0da0
+""2025-10-23 20:51:47 Adding type registration imm_calendar_time -> org.hibernate.type.BasicTypeReference@6999ffe4
+""2025-10-23 20:51:47 Adding type registration imm_binary -> org.hibernate.type.BasicTypeReference@3601877c
+""2025-10-23 20:51:47 Adding type registration imm_serializable -> org.hibernate.type.BasicTypeReference@6c48a5f
+""2025-10-23 20:51:47 HikariPool-1 - Starting...
+""2025-10-23 20:51:47 HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@30843c31
+""2025-10-23 20:51:47 HikariPool-1 - Start completed.
+""2025-10-23 20:51:47 HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
 	Database driver: undefined/unknown
 	Database version: 8.0.42
 	Autocommit mode: undefined/unknown
 	Isolation level: undefined/unknown
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-""2025-10-18 19:43:10 addDescriptor(12, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@47cd6fd8) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@62945822)
-""2025-10-18 19:43:10 addDescriptor(-9, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@5fd8777a) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@653aa4d6)
-""2025-10-18 19:43:10 addDescriptor(-3, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@4925a406) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@9b0b048)
-""2025-10-18 19:43:10 addDescriptor(4003, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@154f65a3) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@25636fc8)
-""2025-10-18 19:43:10 addDescriptor(4001, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@4102faf6) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@4d3c306e)
-""2025-10-18 19:43:10 addDescriptor(4002, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@23302617) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@1d131096)
-""2025-10-18 19:43:10 addDescriptor(2004, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@4b908c88) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@67837ad4)
-""2025-10-18 19:43:10 addDescriptor(2005, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@4521f8ad) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@4033c73f)
-""2025-10-18 19:43:10 addDescriptor(2011, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@f08e77d) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@73a16992)
-""2025-10-18 19:43:10 addDescriptor(NCharTypeDescriptor) replaced previous registration(CharTypeDescriptor)
-""2025-10-18 19:43:10 addDescriptor(NVarcharTypeDescriptor) replaced previous registration(VarcharTypeDescriptor)
-""2025-10-18 19:43:10 addDescriptor(LongNVarcharTypeDescriptor) replaced previous registration(LongVarcharTypeDescriptor)
-""2025-10-18 19:43:10 addDescriptor(NClobTypeDescriptor(DEFAULT)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
-""2025-10-18 19:43:10 Adding type registration null -> org.hibernate.type.NullType@390f03db
-""2025-10-18 19:43:10 Type registration key [null] overrode previous entry : `org.hibernate.type.NullType@1dfb6432`
-""2025-10-18 19:43:10 Adding type registration org.hibernate.type.DurationType -> basicType@21(java.time.Duration,3015)
-""2025-10-18 19:43:10 Adding type registration Duration -> basicType@21(java.time.Duration,3015)
-""2025-10-18 19:43:10 Adding type registration java.time.Duration -> basicType@21(java.time.Duration,3015)
-""2025-10-18 19:43:10 Adding type registration org.hibernate.type.OffsetDateTimeType -> basicType@22(java.time.OffsetDateTime,3003)
-""2025-10-18 19:43:10 Adding type registration OffsetDateTime -> basicType@22(java.time.OffsetDateTime,3003)
-""2025-10-18 19:43:10 Adding type registration java.time.OffsetDateTime -> basicType@22(java.time.OffsetDateTime,3003)
-""2025-10-18 19:43:10 Adding type registration org.hibernate.type.ZonedDateTimeType -> basicType@23(java.time.ZonedDateTime,3003)
-""2025-10-18 19:43:10 Adding type registration ZonedDateTime -> basicType@23(java.time.ZonedDateTime,3003)
-""2025-10-18 19:43:10 Adding type registration java.time.ZonedDateTime -> basicType@23(java.time.ZonedDateTime,3003)
-""2025-10-18 19:43:10 Adding type registration org.hibernate.type.OffsetTimeType -> basicType@24(java.time.OffsetTime,3007)
-""2025-10-18 19:43:10 Adding type registration OffsetTime -> basicType@24(java.time.OffsetTime,3007)
-""2025-10-18 19:43:10 Adding type registration java.time.OffsetTime -> basicType@24(java.time.OffsetTime,3007)
-""2025-10-18 19:43:10 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@675b21fa] to MetadataBuildingContext [org.hibernate.boot.internal.MetadataBuildingContextRootImpl@2f200163]
-""2025-10-18 19:43:10 HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-""2025-10-18 19:43:10 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@675b21fa] to SessionFactoryImplementor [org.hibernate.internal.SessionFactoryImpl@c4e2740]
-""2025-10-18 19:43:10 Handling #sessionFactoryCreated from [org.hibernate.internal.SessionFactoryImpl@c4e2740] for TypeConfiguration
-""2025-10-18 19:43:10 Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
-""2025-10-18 19:43:10 spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-""2025-10-18 19:43:10 Started Md05Session12BaiTongHopNamingLoggingApplication in 1.379 seconds (process running for 748.735)
-""2025-10-18 19:43:32 Handling #sessionFactoryClosed from [org.hibernate.internal.SessionFactoryImpl@c4e2740] for TypeConfiguration
-""2025-10-18 19:43:32 Un-scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration$Scope@2ea49fc0] from SessionFactory [org.hibernate.internal.SessionFactoryImpl@c4e2740]
-""2025-10-18 19:43:32 HikariPool-2 - Shutdown initiated...
-""2025-10-18 19:43:32 HikariPool-2 - Shutdown completed.
-""2025-10-18 19:43:33 Starting Md05Session12BaiTongHopNamingLoggingApplication using Java 17.0.15 with PID 22904 (C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging\build\classes\java\main started by phamn in C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging)
-""2025-10-18 19:43:33 No active profile set, falling back to 1 default profile: "default"
-""2025-10-18 19:43:33 Starting service [Tomcat]
-""2025-10-18 19:43:33 Starting Servlet engine: [Apache Tomcat/10.1.46]
-""2025-10-18 19:43:33 Initializing Spring embedded WebApplicationContext
-""2025-10-18 19:43:33 HHH000204: Processing PersistenceUnitInfo [name: default]
-""2025-10-18 19:43:33 HHH000026: Second-level cache disabled
-""2025-10-18 19:43:33 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@3919ab9b
-""2025-10-18 19:43:33 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@3919ab9b
-""2025-10-18 19:43:33 Adding type registration java.lang.Boolean -> org.hibernate.type.BasicTypeReference@3919ab9b
-""2025-10-18 19:43:33 Adding type registration numeric_boolean -> org.hibernate.type.BasicTypeReference@20336f20
-""2025-10-18 19:43:33 Adding type registration org.hibernate.type.NumericBooleanConverter -> org.hibernate.type.BasicTypeReference@20336f20
-""2025-10-18 19:43:33 Adding type registration true_false -> org.hibernate.type.BasicTypeReference@d3cf718
-""2025-10-18 19:43:33 Adding type registration org.hibernate.type.TrueFalseConverter -> org.hibernate.type.BasicTypeReference@d3cf718
-""2025-10-18 19:43:33 Adding type registration yes_no -> org.hibernate.type.BasicTypeReference@40df022
-""2025-10-18 19:43:33 Adding type registration org.hibernate.type.YesNoConverter -> org.hibernate.type.BasicTypeReference@40df022
-""2025-10-18 19:43:33 Adding type registration byte -> org.hibernate.type.BasicTypeReference@70bcc64b
-""2025-10-18 19:43:33 Adding type registration byte -> org.hibernate.type.BasicTypeReference@70bcc64b
-""2025-10-18 19:43:33 Adding type registration java.lang.Byte -> org.hibernate.type.BasicTypeReference@70bcc64b
-""2025-10-18 19:43:33 Adding type registration binary -> org.hibernate.type.BasicTypeReference@4b4dfd13
-""2025-10-18 19:43:33 Adding type registration byte[] -> org.hibernate.type.BasicTypeReference@4b4dfd13
-""2025-10-18 19:43:33 Adding type registration [B -> org.hibernate.type.BasicTypeReference@4b4dfd13
-""2025-10-18 19:43:33 Adding type registration binary_wrapper -> org.hibernate.type.BasicTypeReference@5c5c363e
-""2025-10-18 19:43:33 Adding type registration wrapper-binary -> org.hibernate.type.BasicTypeReference@5c5c363e
-""2025-10-18 19:43:33 Adding type registration image -> org.hibernate.type.BasicTypeReference@78ddedc3
-""2025-10-18 19:43:33 Adding type registration blob -> org.hibernate.type.BasicTypeReference@437f0462
-""2025-10-18 19:43:33 Adding type registration java.sql.Blob -> org.hibernate.type.BasicTypeReference@437f0462
-""2025-10-18 19:43:33 Adding type registration materialized_blob -> org.hibernate.type.BasicTypeReference@28ad9219
-""2025-10-18 19:43:33 Adding type registration materialized_blob_wrapper -> org.hibernate.type.BasicTypeReference@157dacf4
-""2025-10-18 19:43:33 Adding type registration short -> org.hibernate.type.BasicTypeReference@2d9f86d
-""2025-10-18 19:43:33 Adding type registration short -> org.hibernate.type.BasicTypeReference@2d9f86d
-""2025-10-18 19:43:33 Adding type registration java.lang.Short -> org.hibernate.type.BasicTypeReference@2d9f86d
-""2025-10-18 19:43:33 Adding type registration integer -> org.hibernate.type.BasicTypeReference@393ea040
-""2025-10-18 19:43:33 Adding type registration int -> org.hibernate.type.BasicTypeReference@393ea040
-""2025-10-18 19:43:33 Adding type registration java.lang.Integer -> org.hibernate.type.BasicTypeReference@393ea040
-""2025-10-18 19:43:33 Adding type registration long -> org.hibernate.type.BasicTypeReference@7dc7c024
-""2025-10-18 19:43:33 Adding type registration long -> org.hibernate.type.BasicTypeReference@7dc7c024
-""2025-10-18 19:43:33 Adding type registration java.lang.Long -> org.hibernate.type.BasicTypeReference@7dc7c024
-""2025-10-18 19:43:33 Adding type registration float -> org.hibernate.type.BasicTypeReference@5a5c964
-""2025-10-18 19:43:33 Adding type registration float -> org.hibernate.type.BasicTypeReference@5a5c964
-""2025-10-18 19:43:33 Adding type registration java.lang.Float -> org.hibernate.type.BasicTypeReference@5a5c964
-""2025-10-18 19:43:33 Adding type registration double -> org.hibernate.type.BasicTypeReference@48f2532d
-""2025-10-18 19:43:33 Adding type registration double -> org.hibernate.type.BasicTypeReference@48f2532d
-""2025-10-18 19:43:33 Adding type registration java.lang.Double -> org.hibernate.type.BasicTypeReference@48f2532d
-""2025-10-18 19:43:33 Adding type registration big_integer -> org.hibernate.type.BasicTypeReference@402d6d3
-""2025-10-18 19:43:33 Adding type registration java.math.BigInteger -> org.hibernate.type.BasicTypeReference@402d6d3
-""2025-10-18 19:43:33 Adding type registration big_decimal -> org.hibernate.type.BasicTypeReference@4707f097
-""2025-10-18 19:43:33 Adding type registration java.math.BigDecimal -> org.hibernate.type.BasicTypeReference@4707f097
-""2025-10-18 19:43:33 Adding type registration character -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:43:33 Adding type registration char -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:43:33 Adding type registration java.lang.Character -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:43:33 Adding type registration character_nchar -> org.hibernate.type.BasicTypeReference@3673b264
-""2025-10-18 19:43:33 Adding type registration string -> org.hibernate.type.BasicTypeReference@24d54e37
-""2025-10-18 19:43:33 Adding type registration java.lang.String -> org.hibernate.type.BasicTypeReference@24d54e37
-""2025-10-18 19:43:33 Adding type registration nstring -> org.hibernate.type.BasicTypeReference@5cae8172
-""2025-10-18 19:43:33 Adding type registration characters -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:43:33 Adding type registration char[] -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:43:33 Adding type registration [C -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:43:33 Adding type registration wrapper-characters -> org.hibernate.type.BasicTypeReference@ca3fe29
-""2025-10-18 19:43:33 Adding type registration text -> org.hibernate.type.BasicTypeReference@289ad7c
-""2025-10-18 19:43:33 Adding type registration ntext -> org.hibernate.type.BasicTypeReference@2a84094e
-""2025-10-18 19:43:33 Adding type registration clob -> org.hibernate.type.BasicTypeReference@494eadb4
-""2025-10-18 19:43:33 Adding type registration java.sql.Clob -> org.hibernate.type.BasicTypeReference@494eadb4
-""2025-10-18 19:43:33 Adding type registration nclob -> org.hibernate.type.BasicTypeReference@5a0f5002
-""2025-10-18 19:43:33 Adding type registration java.sql.NClob -> org.hibernate.type.BasicTypeReference@5a0f5002
-""2025-10-18 19:43:33 Adding type registration materialized_clob -> org.hibernate.type.BasicTypeReference@1522e472
-""2025-10-18 19:43:33 Adding type registration materialized_clob_char_array -> org.hibernate.type.BasicTypeReference@1fe651e1
-""2025-10-18 19:43:33 Adding type registration materialized_clob_character_array -> org.hibernate.type.BasicTypeReference@23797ca4
-""2025-10-18 19:43:33 Adding type registration materialized_nclob -> org.hibernate.type.BasicTypeReference@356a789
-""2025-10-18 19:43:33 Adding type registration materialized_nclob_character_array -> org.hibernate.type.BasicTypeReference@155d2e5
-""2025-10-18 19:43:33 Adding type registration materialized_nclob_char_array -> org.hibernate.type.BasicTypeReference@2c11e277
-""2025-10-18 19:43:33 Adding type registration Duration -> org.hibernate.type.BasicTypeReference@44e5270d
-""2025-10-18 19:43:33 Adding type registration java.time.Duration -> org.hibernate.type.BasicTypeReference@44e5270d
-""2025-10-18 19:43:33 Adding type registration LocalDateTime -> org.hibernate.type.BasicTypeReference@7239aaf7
-""2025-10-18 19:43:33 Adding type registration java.time.LocalDateTime -> org.hibernate.type.BasicTypeReference@7239aaf7
-""2025-10-18 19:43:33 Adding type registration LocalDate -> org.hibernate.type.BasicTypeReference@5d548caf
-""2025-10-18 19:43:33 Adding type registration java.time.LocalDate -> org.hibernate.type.BasicTypeReference@5d548caf
-""2025-10-18 19:43:33 Adding type registration LocalTime -> org.hibernate.type.BasicTypeReference@7ef5df28
-""2025-10-18 19:43:33 Adding type registration java.time.LocalTime -> org.hibernate.type.BasicTypeReference@7ef5df28
-""2025-10-18 19:43:33 Adding type registration OffsetDateTime -> org.hibernate.type.BasicTypeReference@134552b4
-""2025-10-18 19:43:33 Adding type registration java.time.OffsetDateTime -> org.hibernate.type.BasicTypeReference@134552b4
-""2025-10-18 19:43:33 Adding type registration OffsetDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@2c143c39
-""2025-10-18 19:43:33 Adding type registration OffsetDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@55dcece0
-""2025-10-18 19:43:33 Adding type registration OffsetTime -> org.hibernate.type.BasicTypeReference@58075ec
-""2025-10-18 19:43:33 Adding type registration java.time.OffsetTime -> org.hibernate.type.BasicTypeReference@58075ec
-""2025-10-18 19:43:33 Adding type registration OffsetTimeUtc -> org.hibernate.type.BasicTypeReference@3ce9571a
-""2025-10-18 19:43:33 Adding type registration OffsetTimeWithTimezone -> org.hibernate.type.BasicTypeReference@3111414a
-""2025-10-18 19:43:33 Adding type registration OffsetTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@3180064
-""2025-10-18 19:43:33 Adding type registration ZonedDateTime -> org.hibernate.type.BasicTypeReference@5313afe
-""2025-10-18 19:43:33 Adding type registration java.time.ZonedDateTime -> org.hibernate.type.BasicTypeReference@5313afe
-""2025-10-18 19:43:33 Adding type registration ZonedDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@7396ecc5
-""2025-10-18 19:43:33 Adding type registration ZonedDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@48b6f8ec
-""2025-10-18 19:43:33 Adding type registration date -> org.hibernate.type.BasicTypeReference@b6edabe
-""2025-10-18 19:43:33 Adding type registration java.sql.Date -> org.hibernate.type.BasicTypeReference@b6edabe
-""2025-10-18 19:43:33 Adding type registration time -> org.hibernate.type.BasicTypeReference@704f7e7
-""2025-10-18 19:43:33 Adding type registration java.sql.Time -> org.hibernate.type.BasicTypeReference@704f7e7
-""2025-10-18 19:43:33 Adding type registration timestamp -> org.hibernate.type.BasicTypeReference@43b0d306
-""2025-10-18 19:43:33 Adding type registration java.sql.Timestamp -> org.hibernate.type.BasicTypeReference@43b0d306
-""2025-10-18 19:43:33 Adding type registration java.util.Date -> org.hibernate.type.BasicTypeReference@43b0d306
-""2025-10-18 19:43:33 Adding type registration calendar -> org.hibernate.type.BasicTypeReference@3cbe2204
-""2025-10-18 19:43:33 Adding type registration java.util.Calendar -> org.hibernate.type.BasicTypeReference@3cbe2204
-""2025-10-18 19:43:33 Adding type registration java.util.GregorianCalendar -> org.hibernate.type.BasicTypeReference@3cbe2204
-""2025-10-18 19:43:33 Adding type registration calendar_date -> org.hibernate.type.BasicTypeReference@4178a407
-""2025-10-18 19:43:33 Adding type registration calendar_time -> org.hibernate.type.BasicTypeReference@6163c800
-""2025-10-18 19:43:33 Adding type registration instant -> org.hibernate.type.BasicTypeReference@240e0fc9
-""2025-10-18 19:43:33 Adding type registration java.time.Instant -> org.hibernate.type.BasicTypeReference@240e0fc9
-""2025-10-18 19:43:33 Adding type registration uuid -> org.hibernate.type.BasicTypeReference@69eda74e
-""2025-10-18 19:43:33 Adding type registration java.util.UUID -> org.hibernate.type.BasicTypeReference@69eda74e
-""2025-10-18 19:43:33 Adding type registration pg-uuid -> org.hibernate.type.BasicTypeReference@69eda74e
-""2025-10-18 19:43:33 Adding type registration uuid-binary -> org.hibernate.type.BasicTypeReference@6db16ee8
-""2025-10-18 19:43:33 Adding type registration uuid-char -> org.hibernate.type.BasicTypeReference@12ed8896
-""2025-10-18 19:43:33 Adding type registration class -> org.hibernate.type.BasicTypeReference@46c9bd45
-""2025-10-18 19:43:33 Adding type registration java.lang.Class -> org.hibernate.type.BasicTypeReference@46c9bd45
-""2025-10-18 19:43:33 Adding type registration currency -> org.hibernate.type.BasicTypeReference@421ab505
-""2025-10-18 19:43:33 Adding type registration Currency -> org.hibernate.type.BasicTypeReference@421ab505
-""2025-10-18 19:43:33 Adding type registration java.util.Currency -> org.hibernate.type.BasicTypeReference@421ab505
-""2025-10-18 19:43:33 Adding type registration locale -> org.hibernate.type.BasicTypeReference@243a5580
-""2025-10-18 19:43:33 Adding type registration java.util.Locale -> org.hibernate.type.BasicTypeReference@243a5580
-""2025-10-18 19:43:33 Adding type registration serializable -> org.hibernate.type.BasicTypeReference@5aedd0a9
-""2025-10-18 19:43:33 Adding type registration java.io.Serializable -> org.hibernate.type.BasicTypeReference@5aedd0a9
-""2025-10-18 19:43:33 Adding type registration timezone -> org.hibernate.type.BasicTypeReference@51c57d24
-""2025-10-18 19:43:33 Adding type registration java.util.TimeZone -> org.hibernate.type.BasicTypeReference@51c57d24
-""2025-10-18 19:43:33 Adding type registration ZoneOffset -> org.hibernate.type.BasicTypeReference@46e04884
-""2025-10-18 19:43:33 Adding type registration java.time.ZoneOffset -> org.hibernate.type.BasicTypeReference@46e04884
-""2025-10-18 19:43:33 Adding type registration url -> org.hibernate.type.BasicTypeReference@3000838d
-""2025-10-18 19:43:33 Adding type registration java.net.URL -> org.hibernate.type.BasicTypeReference@3000838d
-""2025-10-18 19:43:33 Adding type registration vector -> org.hibernate.type.BasicTypeReference@4dc75bc
-""2025-10-18 19:43:33 Adding type registration float_vector -> org.hibernate.type.BasicTypeReference@7e0a145e
-""2025-10-18 19:43:33 Adding type registration double_vector -> org.hibernate.type.BasicTypeReference@3aead773
-""2025-10-18 19:43:33 Adding type registration byte_vector -> org.hibernate.type.BasicTypeReference@ec22748
-""2025-10-18 19:43:33 Adding type registration row_version -> org.hibernate.type.BasicTypeReference@69d4c2b9
-""2025-10-18 19:43:33 Adding type registration object -> org.hibernate.type.JavaObjectType@17818cb9
-""2025-10-18 19:43:33 Adding type registration java.lang.Object -> org.hibernate.type.JavaObjectType@17818cb9
-""2025-10-18 19:43:33 Adding type registration null -> org.hibernate.type.NullType@1dfb6432
-""2025-10-18 19:43:33 Adding type registration imm_date -> org.hibernate.type.BasicTypeReference@1c789dd5
-""2025-10-18 19:43:33 Adding type registration imm_time -> org.hibernate.type.BasicTypeReference@5d93dba8
-""2025-10-18 19:43:33 Adding type registration imm_timestamp -> org.hibernate.type.BasicTypeReference@540dad2
-""2025-10-18 19:43:33 Adding type registration imm_calendar -> org.hibernate.type.BasicTypeReference@202582da
-""2025-10-18 19:43:33 Adding type registration imm_calendar_date -> org.hibernate.type.BasicTypeReference@786b253e
-""2025-10-18 19:43:33 Adding type registration imm_calendar_time -> org.hibernate.type.BasicTypeReference@3be6ef00
-""2025-10-18 19:43:33 Adding type registration imm_binary -> org.hibernate.type.BasicTypeReference@387334e4
-""2025-10-18 19:43:33 Adding type registration imm_serializable -> org.hibernate.type.BasicTypeReference@344c5262
-""2025-10-18 19:43:33 HikariPool-3 - Starting...
-""2025-10-18 19:43:33 HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2c163d70
-""2025-10-18 19:43:33 HikariPool-3 - Start completed.
-""2025-10-18 19:43:33 HHH10001005: Database info:
-	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
-	Database driver: undefined/unknown
-	Database version: 8.0.42
-	Autocommit mode: undefined/unknown
-	Isolation level: undefined/unknown
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-""2025-10-18 19:43:33 addDescriptor(12, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@25aeb666) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@69b0e43b)
-""2025-10-18 19:43:33 addDescriptor(-9, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@7450a9c0) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@70c55e9d)
-""2025-10-18 19:43:33 addDescriptor(-3, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@2008cb65) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@4e777263)
-""2025-10-18 19:43:33 addDescriptor(4003, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@3f98ccc4) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@65f35c1c)
-""2025-10-18 19:43:33 addDescriptor(4001, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@346f024) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@76577e45)
-""2025-10-18 19:43:33 addDescriptor(4002, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@fd072a7) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@70bcccfd)
-""2025-10-18 19:43:33 addDescriptor(2004, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@444fc51e) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@9a72e84)
-""2025-10-18 19:43:33 addDescriptor(2005, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@5ee305d) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@1323df39)
-""2025-10-18 19:43:33 addDescriptor(2011, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@29fe9f76) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@199d47c3)
-""2025-10-18 19:43:33 addDescriptor(NCharTypeDescriptor) replaced previous registration(CharTypeDescriptor)
-""2025-10-18 19:43:33 addDescriptor(NVarcharTypeDescriptor) replaced previous registration(VarcharTypeDescriptor)
-""2025-10-18 19:43:33 addDescriptor(LongNVarcharTypeDescriptor) replaced previous registration(LongVarcharTypeDescriptor)
-""2025-10-18 19:43:33 addDescriptor(NClobTypeDescriptor(DEFAULT)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
-""2025-10-18 19:43:33 Adding type registration null -> org.hibernate.type.NullType@6d05e075
-""2025-10-18 19:43:33 Type registration key [null] overrode previous entry : `org.hibernate.type.NullType@1dfb6432`
-""2025-10-18 19:43:33 Adding type registration org.hibernate.type.DurationType -> basicType@41(java.time.Duration,3015)
-""2025-10-18 19:43:33 Adding type registration Duration -> basicType@41(java.time.Duration,3015)
-""2025-10-18 19:43:33 Adding type registration java.time.Duration -> basicType@41(java.time.Duration,3015)
-""2025-10-18 19:43:33 Adding type registration org.hibernate.type.OffsetDateTimeType -> basicType@42(java.time.OffsetDateTime,3003)
-""2025-10-18 19:43:33 Adding type registration OffsetDateTime -> basicType@42(java.time.OffsetDateTime,3003)
-""2025-10-18 19:43:33 Adding type registration java.time.OffsetDateTime -> basicType@42(java.time.OffsetDateTime,3003)
-""2025-10-18 19:43:33 Adding type registration org.hibernate.type.ZonedDateTimeType -> basicType@43(java.time.ZonedDateTime,3003)
-""2025-10-18 19:43:33 Adding type registration ZonedDateTime -> basicType@43(java.time.ZonedDateTime,3003)
-""2025-10-18 19:43:33 Adding type registration java.time.ZonedDateTime -> basicType@43(java.time.ZonedDateTime,3003)
-""2025-10-18 19:43:33 Adding type registration org.hibernate.type.OffsetTimeType -> basicType@44(java.time.OffsetTime,3007)
-""2025-10-18 19:43:33 Adding type registration OffsetTime -> basicType@44(java.time.OffsetTime,3007)
-""2025-10-18 19:43:33 Adding type registration java.time.OffsetTime -> basicType@44(java.time.OffsetTime,3007)
-""2025-10-18 19:43:33 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@605220fb] to MetadataBuildingContext [org.hibernate.boot.internal.MetadataBuildingContextRootImpl@3d8a16a8]
-""2025-10-18 19:43:33 HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-""2025-10-18 19:43:33 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@605220fb] to SessionFactoryImplementor [org.hibernate.internal.SessionFactoryImpl@49d6020d]
-""2025-10-18 19:43:33 Handling #sessionFactoryCreated from [org.hibernate.internal.SessionFactoryImpl@49d6020d] for TypeConfiguration
-""2025-10-18 19:43:33 Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
-""2025-10-18 19:43:33 spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-""2025-10-18 19:43:34 Started Md05Session12BaiTongHopNamingLoggingApplication in 1.089 seconds (process running for 772.089)
-""2025-10-18 19:48:21 Handling #sessionFactoryClosed from [org.hibernate.internal.SessionFactoryImpl@49d6020d] for TypeConfiguration
-""2025-10-18 19:48:21 Un-scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration$Scope@7d9c25a0] from SessionFactory [org.hibernate.internal.SessionFactoryImpl@49d6020d]
-""2025-10-18 19:48:21 HikariPool-3 - Shutdown initiated...
-""2025-10-18 19:48:21 HikariPool-3 - Shutdown completed.
-""2025-10-18 19:48:22 Starting Md05Session12BaiTongHopNamingLoggingApplication using Java 17.0.15 with PID 22904 (C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging\build\classes\java\main started by phamn in C:\JAVA_WEB_SERVICE\MD05_Session12_Bai_Tong_Hop_Naming_Logging)
-""2025-10-18 19:48:22 No active profile set, falling back to 1 default profile: "default"
-""2025-10-18 19:48:22 Starting service [Tomcat]
-""2025-10-18 19:48:22 Starting Servlet engine: [Apache Tomcat/10.1.46]
-""2025-10-18 19:48:22 Initializing Spring embedded WebApplicationContext
-""2025-10-18 19:48:22 HHH000204: Processing PersistenceUnitInfo [name: default]
-""2025-10-18 19:48:22 HHH000026: Second-level cache disabled
-""2025-10-18 19:48:22 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@3919ab9b
-""2025-10-18 19:48:22 Adding type registration boolean -> org.hibernate.type.BasicTypeReference@3919ab9b
-""2025-10-18 19:48:22 Adding type registration java.lang.Boolean -> org.hibernate.type.BasicTypeReference@3919ab9b
-""2025-10-18 19:48:22 Adding type registration numeric_boolean -> org.hibernate.type.BasicTypeReference@20336f20
-""2025-10-18 19:48:22 Adding type registration org.hibernate.type.NumericBooleanConverter -> org.hibernate.type.BasicTypeReference@20336f20
-""2025-10-18 19:48:22 Adding type registration true_false -> org.hibernate.type.BasicTypeReference@d3cf718
-""2025-10-18 19:48:22 Adding type registration org.hibernate.type.TrueFalseConverter -> org.hibernate.type.BasicTypeReference@d3cf718
-""2025-10-18 19:48:22 Adding type registration yes_no -> org.hibernate.type.BasicTypeReference@40df022
-""2025-10-18 19:48:22 Adding type registration org.hibernate.type.YesNoConverter -> org.hibernate.type.BasicTypeReference@40df022
-""2025-10-18 19:48:22 Adding type registration byte -> org.hibernate.type.BasicTypeReference@70bcc64b
-""2025-10-18 19:48:22 Adding type registration byte -> org.hibernate.type.BasicTypeReference@70bcc64b
-""2025-10-18 19:48:22 Adding type registration java.lang.Byte -> org.hibernate.type.BasicTypeReference@70bcc64b
-""2025-10-18 19:48:22 Adding type registration binary -> org.hibernate.type.BasicTypeReference@4b4dfd13
-""2025-10-18 19:48:22 Adding type registration byte[] -> org.hibernate.type.BasicTypeReference@4b4dfd13
-""2025-10-18 19:48:22 Adding type registration [B -> org.hibernate.type.BasicTypeReference@4b4dfd13
-""2025-10-18 19:48:22 Adding type registration binary_wrapper -> org.hibernate.type.BasicTypeReference@5c5c363e
-""2025-10-18 19:48:22 Adding type registration wrapper-binary -> org.hibernate.type.BasicTypeReference@5c5c363e
-""2025-10-18 19:48:22 Adding type registration image -> org.hibernate.type.BasicTypeReference@78ddedc3
-""2025-10-18 19:48:22 Adding type registration blob -> org.hibernate.type.BasicTypeReference@437f0462
-""2025-10-18 19:48:22 Adding type registration java.sql.Blob -> org.hibernate.type.BasicTypeReference@437f0462
-""2025-10-18 19:48:22 Adding type registration materialized_blob -> org.hibernate.type.BasicTypeReference@28ad9219
-""2025-10-18 19:48:22 Adding type registration materialized_blob_wrapper -> org.hibernate.type.BasicTypeReference@157dacf4
-""2025-10-18 19:48:22 Adding type registration short -> org.hibernate.type.BasicTypeReference@2d9f86d
-""2025-10-18 19:48:22 Adding type registration short -> org.hibernate.type.BasicTypeReference@2d9f86d
-""2025-10-18 19:48:22 Adding type registration java.lang.Short -> org.hibernate.type.BasicTypeReference@2d9f86d
-""2025-10-18 19:48:22 Adding type registration integer -> org.hibernate.type.BasicTypeReference@393ea040
-""2025-10-18 19:48:22 Adding type registration int -> org.hibernate.type.BasicTypeReference@393ea040
-""2025-10-18 19:48:22 Adding type registration java.lang.Integer -> org.hibernate.type.BasicTypeReference@393ea040
-""2025-10-18 19:48:22 Adding type registration long -> org.hibernate.type.BasicTypeReference@7dc7c024
-""2025-10-18 19:48:22 Adding type registration long -> org.hibernate.type.BasicTypeReference@7dc7c024
-""2025-10-18 19:48:22 Adding type registration java.lang.Long -> org.hibernate.type.BasicTypeReference@7dc7c024
-""2025-10-18 19:48:22 Adding type registration float -> org.hibernate.type.BasicTypeReference@5a5c964
-""2025-10-18 19:48:22 Adding type registration float -> org.hibernate.type.BasicTypeReference@5a5c964
-""2025-10-18 19:48:22 Adding type registration java.lang.Float -> org.hibernate.type.BasicTypeReference@5a5c964
-""2025-10-18 19:48:22 Adding type registration double -> org.hibernate.type.BasicTypeReference@48f2532d
-""2025-10-18 19:48:22 Adding type registration double -> org.hibernate.type.BasicTypeReference@48f2532d
-""2025-10-18 19:48:22 Adding type registration java.lang.Double -> org.hibernate.type.BasicTypeReference@48f2532d
-""2025-10-18 19:48:22 Adding type registration big_integer -> org.hibernate.type.BasicTypeReference@402d6d3
-""2025-10-18 19:48:22 Adding type registration java.math.BigInteger -> org.hibernate.type.BasicTypeReference@402d6d3
-""2025-10-18 19:48:22 Adding type registration big_decimal -> org.hibernate.type.BasicTypeReference@4707f097
-""2025-10-18 19:48:22 Adding type registration java.math.BigDecimal -> org.hibernate.type.BasicTypeReference@4707f097
-""2025-10-18 19:48:22 Adding type registration character -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:48:22 Adding type registration char -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:48:22 Adding type registration java.lang.Character -> org.hibernate.type.BasicTypeReference@6c42effa
-""2025-10-18 19:48:22 Adding type registration character_nchar -> org.hibernate.type.BasicTypeReference@3673b264
-""2025-10-18 19:48:22 Adding type registration string -> org.hibernate.type.BasicTypeReference@24d54e37
-""2025-10-18 19:48:22 Adding type registration java.lang.String -> org.hibernate.type.BasicTypeReference@24d54e37
-""2025-10-18 19:48:22 Adding type registration nstring -> org.hibernate.type.BasicTypeReference@5cae8172
-""2025-10-18 19:48:22 Adding type registration characters -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:48:22 Adding type registration char[] -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:48:22 Adding type registration [C -> org.hibernate.type.BasicTypeReference@27e89822
-""2025-10-18 19:48:22 Adding type registration wrapper-characters -> org.hibernate.type.BasicTypeReference@ca3fe29
-""2025-10-18 19:48:22 Adding type registration text -> org.hibernate.type.BasicTypeReference@289ad7c
-""2025-10-18 19:48:22 Adding type registration ntext -> org.hibernate.type.BasicTypeReference@2a84094e
-""2025-10-18 19:48:22 Adding type registration clob -> org.hibernate.type.BasicTypeReference@494eadb4
-""2025-10-18 19:48:22 Adding type registration java.sql.Clob -> org.hibernate.type.BasicTypeReference@494eadb4
-""2025-10-18 19:48:22 Adding type registration nclob -> org.hibernate.type.BasicTypeReference@5a0f5002
-""2025-10-18 19:48:22 Adding type registration java.sql.NClob -> org.hibernate.type.BasicTypeReference@5a0f5002
-""2025-10-18 19:48:22 Adding type registration materialized_clob -> org.hibernate.type.BasicTypeReference@1522e472
-""2025-10-18 19:48:22 Adding type registration materialized_clob_char_array -> org.hibernate.type.BasicTypeReference@1fe651e1
-""2025-10-18 19:48:22 Adding type registration materialized_clob_character_array -> org.hibernate.type.BasicTypeReference@23797ca4
-""2025-10-18 19:48:22 Adding type registration materialized_nclob -> org.hibernate.type.BasicTypeReference@356a789
-""2025-10-18 19:48:22 Adding type registration materialized_nclob_character_array -> org.hibernate.type.BasicTypeReference@155d2e5
-""2025-10-18 19:48:22 Adding type registration materialized_nclob_char_array -> org.hibernate.type.BasicTypeReference@2c11e277
-""2025-10-18 19:48:22 Adding type registration Duration -> org.hibernate.type.BasicTypeReference@44e5270d
-""2025-10-18 19:48:22 Adding type registration java.time.Duration -> org.hibernate.type.BasicTypeReference@44e5270d
-""2025-10-18 19:48:22 Adding type registration LocalDateTime -> org.hibernate.type.BasicTypeReference@7239aaf7
-""2025-10-18 19:48:22 Adding type registration java.time.LocalDateTime -> org.hibernate.type.BasicTypeReference@7239aaf7
-""2025-10-18 19:48:22 Adding type registration LocalDate -> org.hibernate.type.BasicTypeReference@5d548caf
-""2025-10-18 19:48:22 Adding type registration java.time.LocalDate -> org.hibernate.type.BasicTypeReference@5d548caf
-""2025-10-18 19:48:22 Adding type registration LocalTime -> org.hibernate.type.BasicTypeReference@7ef5df28
-""2025-10-18 19:48:22 Adding type registration java.time.LocalTime -> org.hibernate.type.BasicTypeReference@7ef5df28
-""2025-10-18 19:48:22 Adding type registration OffsetDateTime -> org.hibernate.type.BasicTypeReference@134552b4
-""2025-10-18 19:48:22 Adding type registration java.time.OffsetDateTime -> org.hibernate.type.BasicTypeReference@134552b4
-""2025-10-18 19:48:22 Adding type registration OffsetDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@2c143c39
-""2025-10-18 19:48:22 Adding type registration OffsetDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@55dcece0
-""2025-10-18 19:48:22 Adding type registration OffsetTime -> org.hibernate.type.BasicTypeReference@58075ec
-""2025-10-18 19:48:22 Adding type registration java.time.OffsetTime -> org.hibernate.type.BasicTypeReference@58075ec
-""2025-10-18 19:48:22 Adding type registration OffsetTimeUtc -> org.hibernate.type.BasicTypeReference@3ce9571a
-""2025-10-18 19:48:22 Adding type registration OffsetTimeWithTimezone -> org.hibernate.type.BasicTypeReference@3111414a
-""2025-10-18 19:48:22 Adding type registration OffsetTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@3180064
-""2025-10-18 19:48:22 Adding type registration ZonedDateTime -> org.hibernate.type.BasicTypeReference@5313afe
-""2025-10-18 19:48:22 Adding type registration java.time.ZonedDateTime -> org.hibernate.type.BasicTypeReference@5313afe
-""2025-10-18 19:48:22 Adding type registration ZonedDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@7396ecc5
-""2025-10-18 19:48:22 Adding type registration ZonedDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@48b6f8ec
-""2025-10-18 19:48:22 Adding type registration date -> org.hibernate.type.BasicTypeReference@b6edabe
-""2025-10-18 19:48:22 Adding type registration java.sql.Date -> org.hibernate.type.BasicTypeReference@b6edabe
-""2025-10-18 19:48:22 Adding type registration time -> org.hibernate.type.BasicTypeReference@704f7e7
-""2025-10-18 19:48:22 Adding type registration java.sql.Time -> org.hibernate.type.BasicTypeReference@704f7e7
-""2025-10-18 19:48:22 Adding type registration timestamp -> org.hibernate.type.BasicTypeReference@43b0d306
-""2025-10-18 19:48:22 Adding type registration java.sql.Timestamp -> org.hibernate.type.BasicTypeReference@43b0d306
-""2025-10-18 19:48:22 Adding type registration java.util.Date -> org.hibernate.type.BasicTypeReference@43b0d306
-""2025-10-18 19:48:22 Adding type registration calendar -> org.hibernate.type.BasicTypeReference@3cbe2204
-""2025-10-18 19:48:22 Adding type registration java.util.Calendar -> org.hibernate.type.BasicTypeReference@3cbe2204
-""2025-10-18 19:48:22 Adding type registration java.util.GregorianCalendar -> org.hibernate.type.BasicTypeReference@3cbe2204
-""2025-10-18 19:48:22 Adding type registration calendar_date -> org.hibernate.type.BasicTypeReference@4178a407
-""2025-10-18 19:48:22 Adding type registration calendar_time -> org.hibernate.type.BasicTypeReference@6163c800
-""2025-10-18 19:48:22 Adding type registration instant -> org.hibernate.type.BasicTypeReference@240e0fc9
-""2025-10-18 19:48:22 Adding type registration java.time.Instant -> org.hibernate.type.BasicTypeReference@240e0fc9
-""2025-10-18 19:48:22 Adding type registration uuid -> org.hibernate.type.BasicTypeReference@69eda74e
-""2025-10-18 19:48:22 Adding type registration java.util.UUID -> org.hibernate.type.BasicTypeReference@69eda74e
-""2025-10-18 19:48:22 Adding type registration pg-uuid -> org.hibernate.type.BasicTypeReference@69eda74e
-""2025-10-18 19:48:22 Adding type registration uuid-binary -> org.hibernate.type.BasicTypeReference@6db16ee8
-""2025-10-18 19:48:22 Adding type registration uuid-char -> org.hibernate.type.BasicTypeReference@12ed8896
-""2025-10-18 19:48:22 Adding type registration class -> org.hibernate.type.BasicTypeReference@46c9bd45
-""2025-10-18 19:48:22 Adding type registration java.lang.Class -> org.hibernate.type.BasicTypeReference@46c9bd45
-""2025-10-18 19:48:22 Adding type registration currency -> org.hibernate.type.BasicTypeReference@421ab505
-""2025-10-18 19:48:22 Adding type registration Currency -> org.hibernate.type.BasicTypeReference@421ab505
-""2025-10-18 19:48:22 Adding type registration java.util.Currency -> org.hibernate.type.BasicTypeReference@421ab505
-""2025-10-18 19:48:22 Adding type registration locale -> org.hibernate.type.BasicTypeReference@243a5580
-""2025-10-18 19:48:22 Adding type registration java.util.Locale -> org.hibernate.type.BasicTypeReference@243a5580
-""2025-10-18 19:48:22 Adding type registration serializable -> org.hibernate.type.BasicTypeReference@5aedd0a9
-""2025-10-18 19:48:22 Adding type registration java.io.Serializable -> org.hibernate.type.BasicTypeReference@5aedd0a9
-""2025-10-18 19:48:22 Adding type registration timezone -> org.hibernate.type.BasicTypeReference@51c57d24
-""2025-10-18 19:48:22 Adding type registration java.util.TimeZone -> org.hibernate.type.BasicTypeReference@51c57d24
-""2025-10-18 19:48:22 Adding type registration ZoneOffset -> org.hibernate.type.BasicTypeReference@46e04884
-""2025-10-18 19:48:22 Adding type registration java.time.ZoneOffset -> org.hibernate.type.BasicTypeReference@46e04884
-""2025-10-18 19:48:22 Adding type registration url -> org.hibernate.type.BasicTypeReference@3000838d
-""2025-10-18 19:48:22 Adding type registration java.net.URL -> org.hibernate.type.BasicTypeReference@3000838d
-""2025-10-18 19:48:22 Adding type registration vector -> org.hibernate.type.BasicTypeReference@4dc75bc
-""2025-10-18 19:48:22 Adding type registration float_vector -> org.hibernate.type.BasicTypeReference@7e0a145e
-""2025-10-18 19:48:22 Adding type registration double_vector -> org.hibernate.type.BasicTypeReference@3aead773
-""2025-10-18 19:48:22 Adding type registration byte_vector -> org.hibernate.type.BasicTypeReference@ec22748
-""2025-10-18 19:48:22 Adding type registration row_version -> org.hibernate.type.BasicTypeReference@69d4c2b9
-""2025-10-18 19:48:22 Adding type registration object -> org.hibernate.type.JavaObjectType@17818cb9
-""2025-10-18 19:48:22 Adding type registration java.lang.Object -> org.hibernate.type.JavaObjectType@17818cb9
-""2025-10-18 19:48:22 Adding type registration null -> org.hibernate.type.NullType@1dfb6432
-""2025-10-18 19:48:22 Adding type registration imm_date -> org.hibernate.type.BasicTypeReference@568ed2d5
-""2025-10-18 19:48:22 Adding type registration imm_time -> org.hibernate.type.BasicTypeReference@371c7563
-""2025-10-18 19:48:22 Adding type registration imm_timestamp -> org.hibernate.type.BasicTypeReference@855f57c
-""2025-10-18 19:48:22 Adding type registration imm_calendar -> org.hibernate.type.BasicTypeReference@f7be54
-""2025-10-18 19:48:22 Adding type registration imm_calendar_date -> org.hibernate.type.BasicTypeReference@204fdce5
-""2025-10-18 19:48:22 Adding type registration imm_calendar_time -> org.hibernate.type.BasicTypeReference@742c12e2
-""2025-10-18 19:48:22 Adding type registration imm_binary -> org.hibernate.type.BasicTypeReference@5375f70e
-""2025-10-18 19:48:22 Adding type registration imm_serializable -> org.hibernate.type.BasicTypeReference@6ecdf62a
-""2025-10-18 19:48:22 HikariPool-4 - Starting...
-""2025-10-18 19:48:22 HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2b498c20
-""2025-10-18 19:48:22 HikariPool-4 - Start completed.
-""2025-10-18 19:48:22 HHH10001005: Database info:
-	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-4)']
-	Database driver: undefined/unknown
-	Database version: 8.0.42
-	Autocommit mode: undefined/unknown
-	Isolation level: undefined/unknown
-	Minimum pool size: undefined/unknown
-	Maximum pool size: undefined/unknown
-""2025-10-18 19:48:22 addDescriptor(12, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@65f4ae40) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@38d51637)
-""2025-10-18 19:48:22 addDescriptor(-9, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@498e0b8b) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@32e12b8f)
-""2025-10-18 19:48:22 addDescriptor(-3, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@72a7053d) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@62d3d1f0)
-""2025-10-18 19:48:22 addDescriptor(4003, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@5b384c72) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@60beb9c9)
-""2025-10-18 19:48:22 addDescriptor(4001, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@2afac60e) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@56dacef0)
-""2025-10-18 19:48:22 addDescriptor(4002, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@4f984385) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@5afdcb4e)
-""2025-10-18 19:48:22 addDescriptor(2004, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@26cbbca9) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@26e64bce)
-""2025-10-18 19:48:22 addDescriptor(2005, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@2befa0fc) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@1ffca974)
-""2025-10-18 19:48:22 addDescriptor(2011, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@642970d6) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@7085efa6)
-""2025-10-18 19:48:22 addDescriptor(NCharTypeDescriptor) replaced previous registration(CharTypeDescriptor)
-""2025-10-18 19:48:22 addDescriptor(NVarcharTypeDescriptor) replaced previous registration(VarcharTypeDescriptor)
-""2025-10-18 19:48:22 addDescriptor(LongNVarcharTypeDescriptor) replaced previous registration(LongVarcharTypeDescriptor)
-""2025-10-18 19:48:22 addDescriptor(NClobTypeDescriptor(DEFAULT)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
-""2025-10-18 19:48:22 Adding type registration null -> org.hibernate.type.NullType@26bb590a
-""2025-10-18 19:48:22 Type registration key [null] overrode previous entry : `org.hibernate.type.NullType@1dfb6432`
-""2025-10-18 19:48:22 Adding type registration org.hibernate.type.DurationType -> basicType@61(java.time.Duration,3015)
-""2025-10-18 19:48:22 Adding type registration Duration -> basicType@61(java.time.Duration,3015)
-""2025-10-18 19:48:22 Adding type registration java.time.Duration -> basicType@61(java.time.Duration,3015)
-""2025-10-18 19:48:22 Adding type registration org.hibernate.type.OffsetDateTimeType -> basicType@62(java.time.OffsetDateTime,3003)
-""2025-10-18 19:48:22 Adding type registration OffsetDateTime -> basicType@62(java.time.OffsetDateTime,3003)
-""2025-10-18 19:48:22 Adding type registration java.time.OffsetDateTime -> basicType@62(java.time.OffsetDateTime,3003)
-""2025-10-18 19:48:22 Adding type registration org.hibernate.type.ZonedDateTimeType -> basicType@63(java.time.ZonedDateTime,3003)
-""2025-10-18 19:48:22 Adding type registration ZonedDateTime -> basicType@63(java.time.ZonedDateTime,3003)
-""2025-10-18 19:48:22 Adding type registration java.time.ZonedDateTime -> basicType@63(java.time.ZonedDateTime,3003)
-""2025-10-18 19:48:22 Adding type registration org.hibernate.type.OffsetTimeType -> basicType@64(java.time.OffsetTime,3007)
-""2025-10-18 19:48:22 Adding type registration OffsetTime -> basicType@64(java.time.OffsetTime,3007)
-""2025-10-18 19:48:22 Adding type registration java.time.OffsetTime -> basicType@64(java.time.OffsetTime,3007)
-""2025-10-18 19:48:22 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@5cf6e3a0] to MetadataBuildingContext [org.hibernate.boot.internal.MetadataBuildingContextRootImpl@73f69728]
-""2025-10-18 19:48:22 HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-""2025-10-18 19:48:22 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@5cf6e3a0] to SessionFactoryImplementor [org.hibernate.internal.SessionFactoryImpl@24ea3c28]
-""2025-10-18 19:48:23 Handling #sessionFactoryCreated from [org.hibernate.internal.SessionFactoryImpl@24ea3c28] for TypeConfiguration
-""2025-10-18 19:48:23 Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
-""2025-10-18 19:48:23 spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-""2025-10-18 19:48:23 Started Md05Session12BaiTongHopNamingLoggingApplication in 1.35 seconds (process running for 1061.423)
-""2025-10-18 19:58:46 Handling #sessionFactoryClosed from [org.hibernate.internal.SessionFactoryImpl@24ea3c28] for TypeConfiguration
-""2025-10-18 19:58:46 Un-scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration$Scope@281ad3f1] from SessionFactory [org.hibernate.internal.SessionFactoryImpl@24ea3c28]
-""2025-10-18 19:58:46 HikariPool-4 - Shutdown initiated...
-""2025-10-18 19:58:46 HikariPool-4 - Shutdown completed.
+""2025-10-23 20:51:47 addDescriptor(12, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@5ff6ac0c) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@6ff236f0)
+""2025-10-23 20:51:47 addDescriptor(-9, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@7940a21a) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@46d220f5)
+""2025-10-23 20:51:47 addDescriptor(-3, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@2c2e72ef) replaced previous registration(org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@5295842c)
+""2025-10-23 20:51:47 addDescriptor(4003, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@2e39bc16) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@793be4ac)
+""2025-10-23 20:51:47 addDescriptor(4001, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@26dd486e) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@58170c7d)
+""2025-10-23 20:51:47 addDescriptor(4002, org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@3b2dc265) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@1d155f28)
+""2025-10-23 20:51:47 addDescriptor(2004, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@51c7fadc) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@31d3607d)
+""2025-10-23 20:51:47 addDescriptor(2005, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@64b8b2c8) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@53e34d68)
+""2025-10-23 20:51:47 addDescriptor(2011, org.hibernate.type.descriptor.sql.internal.CapacityDependentDdlType@3d9c5cd2) replaced previous registration(org.hibernate.type.descriptor.sql.internal.DdlTypeImpl@17e61394)
+""2025-10-23 20:51:47 addDescriptor(NCharTypeDescriptor) replaced previous registration(CharTypeDescriptor)
+""2025-10-23 20:51:47 addDescriptor(NVarcharTypeDescriptor) replaced previous registration(VarcharTypeDescriptor)
+""2025-10-23 20:51:47 addDescriptor(LongNVarcharTypeDescriptor) replaced previous registration(LongVarcharTypeDescriptor)
+""2025-10-23 20:51:47 addDescriptor(NClobTypeDescriptor(DEFAULT)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
+""2025-10-23 20:51:47 Adding type registration null -> org.hibernate.type.NullType@3281990c
+""2025-10-23 20:51:47 Type registration key [null] overrode previous entry : `org.hibernate.type.NullType@3cd89e48`
+""2025-10-23 20:51:47 Adding type registration org.hibernate.type.DurationType -> basicType@1(java.time.Duration,3015)
+""2025-10-23 20:51:47 Adding type registration Duration -> basicType@1(java.time.Duration,3015)
+""2025-10-23 20:51:47 Adding type registration java.time.Duration -> basicType@1(java.time.Duration,3015)
+""2025-10-23 20:51:47 Adding type registration org.hibernate.type.OffsetDateTimeType -> basicType@2(java.time.OffsetDateTime,3003)
+""2025-10-23 20:51:47 Adding type registration OffsetDateTime -> basicType@2(java.time.OffsetDateTime,3003)
+""2025-10-23 20:51:47 Adding type registration java.time.OffsetDateTime -> basicType@2(java.time.OffsetDateTime,3003)
+""2025-10-23 20:51:47 Adding type registration org.hibernate.type.ZonedDateTimeType -> basicType@3(java.time.ZonedDateTime,3003)
+""2025-10-23 20:51:47 Adding type registration ZonedDateTime -> basicType@3(java.time.ZonedDateTime,3003)
+""2025-10-23 20:51:47 Adding type registration java.time.ZonedDateTime -> basicType@3(java.time.ZonedDateTime,3003)
+""2025-10-23 20:51:47 Adding type registration org.hibernate.type.OffsetTimeType -> basicType@4(java.time.OffsetTime,3007)
+""2025-10-23 20:51:47 Adding type registration OffsetTime -> basicType@4(java.time.OffsetTime,3007)
+""2025-10-23 20:51:47 Adding type registration java.time.OffsetTime -> basicType@4(java.time.OffsetTime,3007)
+""2025-10-23 20:51:47 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@4e53d130] to MetadataBuildingContext [org.hibernate.boot.internal.MetadataBuildingContextRootImpl@73bb95c1]
+""2025-10-23 20:51:48 HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+""2025-10-23 20:51:48 Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@4e53d130] to SessionFactoryImplementor [org.hibernate.internal.SessionFactoryImpl@2df5f0a2]
+""2025-10-23 20:51:49 Handling #sessionFactoryCreated from [org.hibernate.internal.SessionFactoryImpl@2df5f0a2] for TypeConfiguration
+""2025-10-23 20:51:49 Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+""2025-10-23 20:51:49 spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+""2025-10-23 20:51:50 Started Md05Session12BaiTongHopNamingLoggingApplication in 5.555 seconds (process running for 6.317)
+""2025-10-23 20:52:27 Initializing Spring DispatcherServlet 'dispatcherServlet'
+""2025-10-23 20:52:27 un authentication JWT expired at 2025-10-23T07:46:05Z. Current time: 2025-10-23T20:52:27Z, a difference of 47182215 milliseconds.  Allowed clock skew: 0 milliseconds.
+""2025-10-23 20:52:27 login thanh cong
+""2025-10-23 21:07:30 Handling #sessionFactoryClosed from [org.hibernate.internal.SessionFactoryImpl@2df5f0a2] for TypeConfiguration
+""2025-10-23 21:07:30 Un-scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration$Scope@9138ac9] from SessionFactory [org.hibernate.internal.SessionFactoryImpl@2df5f0a2]
+""2025-10-23 21:07:30 HikariPool-1 - Shutdown initiated...
+""2025-10-23 21:07:30 HikariPool-1 - Shutdown completed.
 "

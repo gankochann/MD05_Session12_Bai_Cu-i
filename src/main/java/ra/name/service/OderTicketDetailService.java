@@ -13,4 +13,8 @@ public class OderTicketDetailService {
         return iOderTicketDetail.findById(id).orElse(null);
     }
 
+    public OrderTicketDetail saveTicket(OrderTicketDetail orderTicketDetail){
+        return iOderTicketDetail.save(orderTicketDetail);
+    }
+
 }
